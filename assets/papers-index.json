@@ -2,6 +2,39 @@
   "schemaVersion": 1,
   "papers": [
     {
+      "id": "2611.37948",
+      "title": "CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation",
+      "url": "papers/2611.37948/",
+      "arxivUrl": "https://arxiv.org/abs/2611.37948",
+      "date": "2026-12-01",
+      "tags": [
+        "VLA 与策略学习",
+        "移动操作"
+      ]
+    },
+    {
+      "id": "2611.36356",
+      "title": "ChangeWAM: Bidirectional Change Guidance for World-Action Models",
+      "url": "papers/2611.36356/",
+      "arxivUrl": "https://arxiv.org/abs/2611.36356",
+      "date": "2026-12-01",
+      "tags": [
+        "VLA 与策略学习",
+        "世界模型与 WAM"
+      ]
+    },
+    {
+      "id": "2611.35950",
+      "title": "RevolveVLN: Evolving Egocentric Memory towards Spatial Intelligence in Vision-Language Navigation",
+      "url": "papers/2611.35950/",
+      "arxivUrl": "https://arxiv.org/abs/2611.35950",
+      "date": "2026-12-01",
+      "tags": [
+        "记忆与技能",
+        "VLN · 视觉语言导航"
+      ]
+    },
+    {
       "id": "2611.31894",
       "title": "RESET: One Demonstration, One Verified World, Self-Improved Skills Across Embodiments",
       "url": "papers/2611.31894/",
