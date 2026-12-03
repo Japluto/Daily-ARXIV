@@ -2,6 +2,38 @@
   "schemaVersion": 1,
   "papers": [
     {
+      "id": "2611.41846",
+      "title": "Harness²: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation",
+      "url": "papers/2611.41846/",
+      "arxivUrl": "https://arxiv.org/abs/2611.41846",
+      "date": "2026-12-03",
+      "tags": [
+        "VLA 与策略学习",
+        "智能体与程序学习",
+        "记忆与技能"
+      ]
+    },
+    {
+      "id": "2612.01035",
+      "title": "Regularized Online Residual RL for High-Dimensional Action Chunks",
+      "url": "papers/2612.01035/",
+      "arxivUrl": "https://arxiv.org/abs/2612.01035",
+      "date": "2026-12-03",
+      "tags": [
+        "VLA 与策略学习"
+      ]
+    },
+    {
+      "id": "2612.00519",
+      "title": "MIKU: Training-Free Adaptation of Vision-Language-Action Models via Retrieval-Augmented Flow Steering",
+      "url": "papers/2612.00519/",
+      "arxivUrl": "https://arxiv.org/abs/2612.00519",
+      "date": "2026-12-03",
+      "tags": [
+        "VLA 与策略学习"
+      ]
+    },
+    {
       "id": "2611.39553",
       "title": "AWAM-0: Agentic World Action Model for Embodied Intelligence",
       "url": "papers/2611.39553/",
