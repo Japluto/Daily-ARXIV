@@ -36,6 +36,26 @@
       ]
     },
     {
+      "id": "2611.41672",
+      "title": "RAAG：从成功经验检索夹爪—物体相对几何",
+      "url": "papers/2611.41672/",
+      "arxivUrl": "https://arxiv.org/abs/2611.41672",
+      "date": "2026-12-04",
+      "tags": [
+        "记忆与技能"
+      ]
+    },
+    {
+      "id": "2611.41642",
+      "title": "MIKASA-Robo-MMM：需要跨移动过程保留信息的仿真基准",
+      "url": "papers/2611.41642/",
+      "arxivUrl": "https://arxiv.org/abs/2611.41642",
+      "date": "2026-12-04",
+      "tags": [
+        "记忆与技能"
+      ]
+    },
+    {
       "id": "2611.41846",
       "title": "Harness²: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation",
       "url": "papers/2611.41846/",
