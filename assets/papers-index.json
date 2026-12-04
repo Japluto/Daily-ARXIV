@@ -2,6 +2,40 @@
   "schemaVersion": 1,
   "papers": [
     {
+      "id": "2612.02981",
+      "title": "ANCHOR: An Executive Runtime Harness for Zero-Shot Vision-Language Navigation and Mobile Manipulation",
+      "url": "papers/2612.02981/",
+      "arxivUrl": "https://arxiv.org/abs/2612.02981",
+      "date": "2026-12-04",
+      "tags": [
+        "智能体与程序学习",
+        "记忆与技能",
+        "移动操作",
+        "VLN · 视觉语言导航"
+      ]
+    },
+    {
+      "id": "2612.03293",
+      "title": "RCVA: Reality-Consistent Visual Augmentation for Trajectory-Compatible Task Transfer and Instruction Grounding in VLA Models",
+      "url": "papers/2612.03293/",
+      "arxivUrl": "https://arxiv.org/abs/2612.03293",
+      "date": "2026-12-04",
+      "tags": [
+        "VLA 与策略学习"
+      ]
+    },
+    {
+      "id": "2612.02557",
+      "title": "Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning",
+      "url": "papers/2612.02557/",
+      "arxivUrl": "https://arxiv.org/abs/2612.02557",
+      "date": "2026-12-04",
+      "tags": [
+        "智能体与程序学习",
+        "记忆与技能"
+      ]
+    },
+    {
       "id": "2611.41846",
       "title": "Harness²: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation",
       "url": "papers/2611.41846/",
