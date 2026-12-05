@@ -2,6 +2,37 @@
   "schemaVersion": 1,
   "papers": [
     {
+      "id": "2612.05733",
+      "title": "Think Less, Act Better: Adaptive Reasoning for Vision-Language-Action Models",
+      "url": "papers/2612.05733/",
+      "arxivUrl": "https://arxiv.org/abs/2612.05733",
+      "date": "2026-12-05",
+      "tags": [
+        "VLA 与策略学习"
+      ]
+    },
+    {
+      "id": "2612.05002",
+      "title": "Lower Cost, Better Actions: ManipISA for Open-Weight Robot Agents",
+      "url": "papers/2612.05002/",
+      "arxivUrl": "https://arxiv.org/abs/2612.05002",
+      "date": "2026-12-05",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2612.05398",
+      "title": "NavBrain-VLN: A Self-Evolving and Collaborative System for Vision-Language Navigation",
+      "url": "papers/2612.05398/",
+      "arxivUrl": "https://arxiv.org/abs/2612.05398",
+      "date": "2026-12-05",
+      "tags": [
+        "智能体与程序学习",
+        "VLN · 视觉语言导航"
+      ]
+    },
+    {
       "id": "2612.02981",
       "title": "ANCHOR: An Executive Runtime Harness for Zero-Shot Vision-Language Navigation and Mobile Manipulation",
       "url": "papers/2612.02981/",
