@@ -2,6 +2,41 @@
   "schemaVersion": 1,
   "papers": [
     {
+      "id": "2612.06090",
+      "title": "SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning",
+      "url": "papers/2612.06090/",
+      "arxivUrl": "https://arxiv.org/abs/2612.06090",
+      "date": "2026-12-06",
+      "tags": [
+        "VLA 与策略学习",
+        "世界模型与 WAM",
+        "记忆与技能"
+      ]
+    },
+    {
+      "id": "2611.40244",
+      "title": "QuadArm-VLA: Shaping Vision-Language-Action Systems for General Quadrupedal Whole-Body Loco-Manipulation",
+      "url": "papers/2611.40244/",
+      "arxivUrl": "https://arxiv.org/abs/2611.40244",
+      "date": "2026-12-06",
+      "tags": [
+        "VLA 与策略学习",
+        "记忆与技能",
+        "移动操作"
+      ]
+    },
+    {
+      "id": "2612.06147",
+      "title": "LoopEngine: Recursive Self-Improvement of Generalist Robot Policies from Deployment Rollouts",
+      "url": "papers/2612.06147/",
+      "arxivUrl": "https://arxiv.org/abs/2612.06147",
+      "date": "2026-12-06",
+      "tags": [
+        "VLA 与策略学习",
+        "世界模型与 WAM"
+      ]
+    },
+    {
       "id": "2612.05733",
       "title": "Think Less, Act Better: Adaptive Reasoning for Vision-Language-Action Models",
       "url": "papers/2612.05733/",
