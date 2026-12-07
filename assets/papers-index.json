@@ -2,6 +2,40 @@
   "schemaVersion": 1,
   "papers": [
     {
+      "id": "2612.05971",
+      "title": "Next-WAM: Any-to-any World Action Model for Robotic Manipulation",
+      "url": "papers/2612.05971/",
+      "arxivUrl": "https://arxiv.org/abs/2612.05971",
+      "date": "2026-12-07",
+      "tags": [
+        "VLA 与策略学习",
+        "世界模型与 WAM",
+        "记忆与技能"
+      ]
+    },
+    {
+      "id": "2612.02179",
+      "title": "LiRA-Bench: Fine-Grained Evaluation of Lighting Robustness and Augmentation for Robotic Manipulation",
+      "url": "papers/2612.02179/",
+      "arxivUrl": "https://arxiv.org/abs/2612.02179",
+      "date": "2026-12-07",
+      "tags": [
+        "VLA 与策略学习"
+      ]
+    },
+    {
+      "id": "2612.01281",
+      "title": "HarnessNav-0: A Generalizable Agentic Framework for Interactive Vision-Language Navigation",
+      "url": "papers/2612.01281/",
+      "arxivUrl": "https://arxiv.org/abs/2612.01281",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习",
+        "记忆与技能",
+        "VLN · 视觉语言导航"
+      ]
+    },
+    {
       "id": "2612.06090",
       "title": "SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning",
       "url": "papers/2612.06090/",
