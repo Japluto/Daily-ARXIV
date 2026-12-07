@@ -4027,6 +4027,1839 @@
       ]
     },
     {
+      "id": "2612.06301",
+      "title": "Agentic Policies: A Tutorial",
+      "url": "papers/2612.06301/",
+      "arxivUrl": "https://arxiv.org/abs/2612.06301",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "source:7cdf695f0275815e3046a228",
+      "title": "Where the Harness Meets the Physical World: A Survey of the Physical Agentic Harness",
+      "url": "papers/source:7cdf695f0275815e3046a228/",
+      "arxivUrl": null,
+      "sourceUrl": "https://liyang.page/paper/ly26p1/",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2610.30108",
+      "title": "Multimodal Embodied Agents: A Unified Capability-centric Perspective from Computer-Use to Robot-Use",
+      "url": "papers/2610.30108/",
+      "arxivUrl": "https://arxiv.org/abs/2610.30108",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2610.20442",
+      "title": "Towards Agentic Robots: Model, Data, Environment, and Harness",
+      "url": "papers/2610.20442/",
+      "arxivUrl": "https://arxiv.org/abs/2610.20442",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2611.39572",
+      "title": "Agentic Robotics: A Functional Perspective",
+      "url": "papers/2611.39572/",
+      "arxivUrl": "https://arxiv.org/abs/2611.39572",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2204.01691",
+      "title": "Do As I Can, Not As I Say: Grounding Language in Robotic Affordances",
+      "url": "papers/2204.01691/",
+      "arxivUrl": "https://arxiv.org/abs/2204.01691",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2207.05608",
+      "title": "Inner Monologue: Embodied Reasoning through Planning with Language Models",
+      "url": "papers/2207.05608/",
+      "arxivUrl": "https://arxiv.org/abs/2207.05608",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2209.07753",
+      "title": "Code as Policies: Language Model Programs for Embodied Control",
+      "url": "papers/2209.07753/",
+      "arxivUrl": "https://arxiv.org/abs/2209.07753",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2307.05973",
+      "title": "VoxPoser: Composable 3D Value Maps for Robotic Manipulation with Language Models",
+      "url": "papers/2307.05973/",
+      "arxivUrl": "https://arxiv.org/abs/2307.05973",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2409.01652",
+      "title": "ReKep: Spatio-Temporal Reasoning of Relational Keypoint Constraints for Robotic Manipulation",
+      "url": "papers/2409.01652/",
+      "arxivUrl": "https://arxiv.org/abs/2409.01652",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "source:527fa4738dcd75e9f00a9a60",
+      "title": "How Claude performs on robotics tasks",
+      "url": "papers/source:527fa4738dcd75e9f00a9a60/",
+      "arxivUrl": null,
+      "sourceUrl": "https://www.anthropic.com/research/claude-plays-robotics",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2609.19138",
+      "title": "In-Context Robot Learning with VLM Agents",
+      "url": "papers/2609.19138/",
+      "arxivUrl": "https://arxiv.org/abs/2609.19138",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2609.22966",
+      "title": "Transferring the Intelligence of VLMs to Robotic Control",
+      "url": "papers/2609.22966/",
+      "arxivUrl": "https://arxiv.org/abs/2609.22966",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2609.34261",
+      "title": "RoboICL: Embodied In-Context Learning with GPT-6 Astra",
+      "url": "papers/2609.34261/",
+      "arxivUrl": "https://arxiv.org/abs/2609.34261",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2610.02459",
+      "title": "OpenRUA: Robot-Use Agents Are Zero-Shot Visuomotor Policies",
+      "url": "papers/2610.02459/",
+      "arxivUrl": "https://arxiv.org/abs/2610.02459",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2603.22435",
+      "title": "CaP-X: A Framework for Benchmarking and Improving Coding Agents for Robot Manipulation",
+      "url": "papers/2603.22435/",
+      "arxivUrl": "https://arxiv.org/abs/2603.22435",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2606.03047",
+      "title": "ModuLoop : Low-Level Code Generation using Modular Synthesizer and Closed-Loop Debugger for Robotic Control",
+      "url": "papers/2606.03047/",
+      "arxivUrl": "https://arxiv.org/abs/2606.03047",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2607.11119",
+      "title": "VIA: Visual Interface Agent for Robot Control",
+      "url": "papers/2607.11119/",
+      "arxivUrl": "https://arxiv.org/abs/2607.11119",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2609.29389",
+      "title": "Robo-Harness K1: Harnessing Robot-Use Agents via Perception Augmentation",
+      "url": "papers/2609.29389/",
+      "arxivUrl": "https://arxiv.org/abs/2609.29389",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2610.14018",
+      "title": "RoboHarness: Minimal Coding Harness, General Robot Agents",
+      "url": "papers/2610.14018/",
+      "arxivUrl": "https://arxiv.org/abs/2610.14018",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2611.01560",
+      "title": "Democratizing Robot-Use Agents: A Unified Harness with Open Models",
+      "url": "papers/2611.01560/",
+      "arxivUrl": "https://arxiv.org/abs/2611.01560",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2611.16009",
+      "title": "JustRUA: A Controlled Study of GPT-6 Robot-Use Agents",
+      "url": "papers/2611.16009/",
+      "arxivUrl": "https://arxiv.org/abs/2611.16009",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2502.19417",
+      "title": "Hi Robot: Open-Ended Instruction Following with Hierarchical Vision-Language-Action Models",
+      "url": "papers/2502.19417/",
+      "arxivUrl": "https://arxiv.org/abs/2502.19417",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2607.08448",
+      "title": "Harness VLA: Steering Frozen VLAs into Reliable Manipulation Primitives via Memory-Guided Agents",
+      "url": "papers/2607.08448/",
+      "arxivUrl": "https://arxiv.org/abs/2607.08448",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2610.01939",
+      "title": "Fewer Tokens, Better Action: GPT-6 Astra Robot Agents with 14% Higher Success Rate but 65% Fewer Tokens",
+      "url": "papers/2610.01939/",
+      "arxivUrl": "https://arxiv.org/abs/2610.01939",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2612.05148",
+      "title": "CARE-VLA: Context-Aware Retrieval of Execution Experience for Agentic VLA Planning",
+      "url": "papers/2612.05148/",
+      "arxivUrl": "https://arxiv.org/abs/2612.05148",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2612.04896",
+      "title": "PAT: A Local Physical Agent That Teaches Its Own VLA",
+      "url": "papers/2612.04896/",
+      "arxivUrl": "https://arxiv.org/abs/2612.04896",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2612.05579",
+      "title": "Agentic Hill Climbing: Test-Time Policy Optimization for Robot Learning",
+      "url": "papers/2612.05579/",
+      "arxivUrl": "https://arxiv.org/abs/2612.05579",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2612.06252",
+      "title": "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates",
+      "url": "papers/2612.06252/",
+      "arxivUrl": "https://arxiv.org/abs/2612.06252",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2606.16458",
+      "title": "RHO: Your Coding Agent is Secretly a Roboticist",
+      "url": "papers/2606.16458/",
+      "arxivUrl": "https://arxiv.org/abs/2606.16458",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2607.00272",
+      "title": "ASPIRE: Agentic /Skills Discovery for Robotics",
+      "url": "papers/2607.00272/",
+      "arxivUrl": "https://arxiv.org/abs/2607.00272",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2607.05369",
+      "title": "GaP: A Graph-as-Policy Multi-Agent Self-Learning Harness For Variational Automation Tasks",
+      "url": "papers/2607.05369/",
+      "arxivUrl": "https://arxiv.org/abs/2607.05369",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2610.04929",
+      "title": "RobotUse: Allocating Computation, Context, and Decisions",
+      "url": "papers/2610.04929/",
+      "arxivUrl": "https://arxiv.org/abs/2610.04929",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2610.12424",
+      "title": "RoboRSI: Stable, efficient, and reusable robot self-evolution in complex real-world environments",
+      "url": "papers/2610.12424/",
+      "arxivUrl": "https://arxiv.org/abs/2610.12424",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2610.18867",
+      "title": "EmbodiedEvo: Self-Evolving Coding Agent For Physical Intelligence",
+      "url": "papers/2610.18867/",
+      "arxivUrl": "https://arxiv.org/abs/2610.18867",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2610.35604",
+      "title": "RoboDoctor: Training-Free Recursive Self-Improvement for Robot Policies",
+      "url": "papers/2610.35604/",
+      "arxivUrl": "https://arxiv.org/abs/2610.35604",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2611.06768",
+      "title": "PyRUA-REAL: Robot Exploration and Adaptive Learning through RSI in the Real World",
+      "url": "papers/2611.06768/",
+      "arxivUrl": "https://arxiv.org/abs/2611.06768",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2611.09030",
+      "title": "A Controlled Study of Models, Skills, Feedback, and Curriculum in Agentic Robotics",
+      "url": "papers/2611.09030/",
+      "arxivUrl": "https://arxiv.org/abs/2611.09030",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2611.34675",
+      "title": "RoboEvo²: Recursive Robot Self-Improvement via Harness-Policy Co-Evolution",
+      "url": "papers/2611.34675/",
+      "arxivUrl": "https://arxiv.org/abs/2611.34675",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2611.27797",
+      "title": "EvoTER: Evolving Embodied Agents via Tool-Use Experience and Reflection",
+      "url": "papers/2611.27797/",
+      "arxivUrl": "https://arxiv.org/abs/2611.27797",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2612.01893",
+      "title": "KnowinAgent-for-RoboDojo Technical Report",
+      "url": "papers/2612.01893/",
+      "arxivUrl": "https://arxiv.org/abs/2612.01893",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2606.18363",
+      "title": "Guava: Distilling Frontier VLMs into a Compact Agent through a Robotic Manipulation Harness",
+      "url": "papers/2606.18363/",
+      "arxivUrl": "https://arxiv.org/abs/2606.18363",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2611.18562",
+      "title": "Training Reasoning Models in Simulation to Natively Use Real Robots",
+      "url": "papers/2611.18562/",
+      "arxivUrl": "https://arxiv.org/abs/2611.18562",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2611.26196",
+      "title": "EmbodyAgent: Post-Training Embodied VLM Agents via Distillation, SFT, and RL",
+      "url": "papers/2611.26196/",
+      "arxivUrl": "https://arxiv.org/abs/2611.26196",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2609.12541",
+      "title": "Agent as Policy for Robotic Manipulation",
+      "url": "papers/2609.12541/",
+      "arxivUrl": "https://arxiv.org/abs/2609.12541",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2611.40946",
+      "title": "RA-RT: Robot Agents in Real Time via Learned Asynchronous Skill Scheduling",
+      "url": "papers/2611.40946/",
+      "arxivUrl": "https://arxiv.org/abs/2611.40946",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2612.06021",
+      "title": "Fast-RUA: Post-Training a Real-Time Robot-Use Agent",
+      "url": "papers/2612.06021/",
+      "arxivUrl": "https://arxiv.org/abs/2612.06021",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2604.09860",
+      "title": "RoboLab: A High-Fidelity Simulation Benchmark for Analysis of Task Generalist Policies",
+      "url": "papers/2604.09860/",
+      "arxivUrl": "https://arxiv.org/abs/2604.09860",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2607.04434",
+      "title": "RoboDojo: A Unified Sim-and-Real Benchmark for Comprehensive Evaluation of Generalist Robot Manipulation Policies",
+      "url": "papers/2607.04434/",
+      "arxivUrl": "https://arxiv.org/abs/2607.04434",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2609.24170",
+      "title": "An Unexpected Robot Policy: Early Evaluations of GPT-6 Astra on RoboDojo and Beyond",
+      "url": "papers/2609.24170/",
+      "arxivUrl": "https://arxiv.org/abs/2609.24170",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2610.10409",
+      "title": "RobotWorld: Benchmarking Multimodal Agents for Robot Use Across Diverse Tasks and Embodiments",
+      "url": "papers/2610.10409/",
+      "arxivUrl": "https://arxiv.org/abs/2610.10409",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "source:041f63dc949830d0eee25a61",
+      "title": "Behind the RoboDojo Boom: Revisiting Embodied Evaluation of Robot-Use Agents",
+      "url": "papers/source:041f63dc949830d0eee25a61/",
+      "arxivUrl": null,
+      "sourceUrl": "https://openrua.ai/revisiting-rua",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2611.36670",
+      "title": "LEAF: Do Agent-as-Policy Robots Notice and Fix Their Own Failures?",
+      "url": "papers/2611.36670/",
+      "arxivUrl": "https://arxiv.org/abs/2611.36670",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2611.37509",
+      "title": "How Much Has Embodied AI Progressed? A Meta-Analysis on Robot Manipulation Benchmarks vs. VLA, WAM, and LLM Agents",
+      "url": "papers/2611.37509/",
+      "arxivUrl": "https://arxiv.org/abs/2611.37509",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2612.05648",
+      "title": "Evidence-Grounded Trajectory Diagnosis for Robot Harness Improvement",
+      "url": "papers/2612.05648/",
+      "arxivUrl": "https://arxiv.org/abs/2612.05648",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2611.18372",
+      "title": "Vision-Language-Action Models: A Life-Cycle Survey of Design, Training and Deployment",
+      "url": "papers/2611.18372/",
+      "arxivUrl": "https://arxiv.org/abs/2611.18372",
+      "date": "2026-12-07",
+      "tags": [
+        "VLA 与策略学习"
+      ]
+    },
+    {
+      "id": "2507.01925",
+      "title": "A Survey on Vision-Language-Action Models: An Action Tokenization Perspective",
+      "url": "papers/2507.01925/",
+      "arxivUrl": "https://arxiv.org/abs/2507.01925",
+      "date": "2026-12-07",
+      "tags": [
+        "VLA 与策略学习"
+      ]
+    },
+    {
+      "id": "2604.23001",
+      "title": "Vision-Language-Action in Robotics: A Survey of Datasets, Benchmarks, and Data Engines",
+      "url": "papers/2604.23001/",
+      "arxivUrl": "https://arxiv.org/abs/2604.23001",
+      "date": "2026-12-07",
+      "tags": [
+        "VLA 与策略学习"
+      ]
+    },
+    {
+      "id": "2510.24795",
+      "title": "A Survey on Efficient Vision-Language-Action Models",
+      "url": "papers/2510.24795/",
+      "arxivUrl": "https://arxiv.org/abs/2510.24795",
+      "date": "2026-12-07",
+      "tags": [
+        "VLA 与策略学习"
+      ]
+    },
+    {
+      "id": "2109.12098",
+      "title": "CLIPort: What and Where Pathways for Robotic Manipulation",
+      "url": "papers/2109.12098/",
+      "arxivUrl": "https://arxiv.org/abs/2109.12098",
+      "date": "2026-12-07",
+      "tags": [
+        "VLA 与策略学习"
+      ]
+    },
+    {
+      "id": "2209.05451",
+      "title": "Perceiver-Actor: A Multi-Task Transformer for Robotic Manipulation",
+      "url": "papers/2209.05451/",
+      "arxivUrl": "https://arxiv.org/abs/2209.05451",
+      "date": "2026-12-07",
+      "tags": [
+        "VLA 与策略学习"
+      ]
+    },
+    {
+      "id": "2210.03094",
+      "title": "VIMA: General Robot Manipulation with Multimodal Prompts",
+      "url": "papers/2210.03094/",
+      "arxivUrl": "https://arxiv.org/abs/2210.03094",
+      "date": "2026-12-07",
+      "tags": [
+        "VLA 与策略学习"
+      ]
+    },
+    {
+      "id": "2212.06817",
+      "title": "RT-1: Robotics Transformer for Real-World Control at Scale",
+      "url": "papers/2212.06817/",
+      "arxivUrl": "https://arxiv.org/abs/2212.06817",
+      "date": "2026-12-07",
+      "tags": [
+        "VLA 与策略学习"
+      ]
+    },
+    {
+      "id": "2303.04137",
+      "title": "Diffusion Policy: Visuomotor Policy Learning via Action Diffusion",
+      "url": "papers/2303.04137/",
+      "arxivUrl": "https://arxiv.org/abs/2303.04137",
+      "date": "2026-12-07",
+      "tags": [
+        "VLA 与策略学习"
+      ]
+    },
+    {
+      "id": "2304.13705",
+      "title": "Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware",
+      "url": "papers/2304.13705/",
+      "arxivUrl": "https://arxiv.org/abs/2304.13705",
+      "date": "2026-12-07",
+      "tags": [
+        "VLA 与策略学习"
+      ]
+    },
+    {
+      "id": "2307.15818",
+      "title": "RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control",
+      "url": "papers/2307.15818/",
+      "arxivUrl": "https://arxiv.org/abs/2307.15818",
+      "date": "2026-12-07",
+      "tags": [
+        "VLA 与策略学习"
+      ]
+    },
+    {
+      "id": "2308.12952",
+      "title": "BridgeData V2: A Dataset for Robot Learning at Scale",
+      "url": "papers/2308.12952/",
+      "arxivUrl": "https://arxiv.org/abs/2308.12952",
+      "date": "2026-12-07",
+      "tags": [
+        "VLA 与策略学习"
+      ]
+    },
+    {
+      "id": "2310.08864",
+      "title": "Open X-Embodiment: Robotic Learning Datasets and RT-X Models",
+      "url": "papers/2310.08864/",
+      "arxivUrl": "https://arxiv.org/abs/2310.08864",
+      "date": "2026-12-07",
+      "tags": [
+        "VLA 与策略学习"
+      ]
+    },
+    {
+      "id": "2401.02117",
+      "title": "Mobile ALOHA: Learning Bimanual Mobile Manipulation with Low-Cost Whole-Body Teleoperation",
+      "url": "papers/2401.02117/",
+      "arxivUrl": "https://arxiv.org/abs/2401.02117",
+      "date": "2026-12-07",
+      "tags": [
+        "VLA 与策略学习"
+      ]
+    },
+    {
+      "id": "2403.12945",
+      "title": "DROID: A Large-Scale In-The-Wild Robot Manipulation Dataset",
+      "url": "papers/2403.12945/",
+      "arxivUrl": "https://arxiv.org/abs/2403.12945",
+      "date": "2026-12-07",
+      "tags": [
+        "VLA 与策略学习"
+      ]
+    },
+    {
+      "id": "2405.12213",
+      "title": "Octo: An Open-Source Generalist Robot Policy",
+      "url": "papers/2405.12213/",
+      "arxivUrl": "https://arxiv.org/abs/2405.12213",
+      "date": "2026-12-07",
+      "tags": [
+        "VLA 与策略学习"
+      ]
+    },
+    {
+      "id": "2406.09246",
+      "title": "OpenVLA: An Open-Source Vision-Language-Action Model",
+      "url": "papers/2406.09246/",
+      "arxivUrl": "https://arxiv.org/abs/2406.09246",
+      "date": "2026-12-07",
+      "tags": [
+        "VLA 与策略学习"
+      ]
+    },
+    {
+      "id": "2410.07864",
+      "title": "RDT-1B: a Diffusion Foundation Model for Bimanual Manipulation",
+      "url": "papers/2410.07864/",
+      "arxivUrl": "https://arxiv.org/abs/2410.07864",
+      "date": "2026-12-07",
+      "tags": [
+        "VLA 与策略学习"
+      ]
+    },
+    {
+      "id": "2410.24164",
+      "title": "π₀: A Vision-Language-Action Flow Model for General Robot Control",
+      "url": "papers/2410.24164/",
+      "arxivUrl": "https://arxiv.org/abs/2410.24164",
+      "date": "2026-12-07",
+      "tags": [
+        "VLA 与策略学习"
+      ]
+    },
+    {
+      "id": "2411.19650",
+      "title": "CogACT: A Foundational Vision-Language-Action Model for Synergizing Cognition and Action in Robotic Manipulation",
+      "url": "papers/2411.19650/",
+      "arxivUrl": "https://arxiv.org/abs/2411.19650",
+      "date": "2026-12-07",
+      "tags": [
+        "VLA 与策略学习"
+      ]
+    },
+    {
+      "id": "2503.14734",
+      "title": "GR00T N1: An Open Foundation Model for Generalist Humanoid Robots",
+      "url": "papers/2503.14734/",
+      "arxivUrl": "https://arxiv.org/abs/2503.14734",
+      "date": "2026-12-07",
+      "tags": [
+        "VLA 与策略学习"
+      ]
+    },
+    {
+      "id": "2501.09747",
+      "title": "FAST: Efficient Action Tokenization for Vision-Language-Action Models",
+      "url": "papers/2501.09747/",
+      "arxivUrl": "https://arxiv.org/abs/2501.09747",
+      "date": "2026-12-07",
+      "tags": [
+        "VLA 与策略学习"
+      ]
+    },
+    {
+      "id": "2501.15830",
+      "title": "SpatialVLA: Exploring Spatial Representations for Visual-Language-Action Model",
+      "url": "papers/2501.15830/",
+      "arxivUrl": "https://arxiv.org/abs/2501.15830",
+      "date": "2026-12-07",
+      "tags": [
+        "VLA 与策略学习"
+      ]
+    },
+    {
+      "id": "2502.19645",
+      "title": "Fine-Tuning Vision-Language-Action Models: Optimizing Speed and Success",
+      "url": "papers/2502.19645/",
+      "arxivUrl": "https://arxiv.org/abs/2502.19645",
+      "date": "2026-12-07",
+      "tags": [
+        "VLA 与策略学习"
+      ]
+    },
+    {
+      "id": "2505.23705",
+      "title": "Knowledge Insulating Vision-Language-Action Models: Train Fast, Run Fast, Generalize Better",
+      "url": "papers/2505.23705/",
+      "arxivUrl": "https://arxiv.org/abs/2505.23705",
+      "date": "2026-12-07",
+      "tags": [
+        "VLA 与策略学习"
+      ]
+    },
+    {
+      "id": "2506.01844",
+      "title": "SmolVLA: A Vision-Language-Action Model for Affordable and Efficient Robotics",
+      "url": "papers/2506.01844/",
+      "arxivUrl": "https://arxiv.org/abs/2506.01844",
+      "date": "2026-12-07",
+      "tags": [
+        "VLA 与策略学习"
+      ]
+    },
+    {
+      "id": "2506.07339",
+      "title": "Real-Time Execution of Action Chunking Flow Policies",
+      "url": "papers/2506.07339/",
+      "arxivUrl": "https://arxiv.org/abs/2506.07339",
+      "date": "2026-12-07",
+      "tags": [
+        "VLA 与策略学习"
+      ]
+    },
+    {
+      "id": "2508.07917",
+      "title": "MolmoAct: Action Reasoning Models that can Reason in Space",
+      "url": "papers/2508.07917/",
+      "arxivUrl": "https://arxiv.org/abs/2508.07917",
+      "date": "2026-12-07",
+      "tags": [
+        "VLA 与策略学习"
+      ]
+    },
+    {
+      "id": "2611.36143",
+      "title": "Grasping in the Dark with In-Hand Proximity: Integrating and Verifying a New Modality in VLAs",
+      "url": "papers/2611.36143/",
+      "arxivUrl": "https://arxiv.org/abs/2611.36143",
+      "date": "2026-12-07",
+      "tags": [
+        "VLA 与策略学习"
+      ]
+    },
+    {
+      "id": "2505.17016",
+      "title": "Interactive Post-Training for Vision-Language-Action Models",
+      "url": "papers/2505.17016/",
+      "arxivUrl": "https://arxiv.org/abs/2505.17016",
+      "date": "2026-12-07",
+      "tags": [
+        "VLA 与策略学习"
+      ]
+    },
+    {
+      "id": "2505.18719",
+      "title": "VLA-RL: Towards Masterful and General Robotic Manipulation with Scalable Reinforcement Learning",
+      "url": "papers/2505.18719/",
+      "arxivUrl": "https://arxiv.org/abs/2505.18719",
+      "date": "2026-12-07",
+      "tags": [
+        "VLA 与策略学习"
+      ]
+    },
+    {
+      "id": "2509.09674",
+      "title": "SimpleVLA-RL: Scaling VLA Training via Reinforcement Learning",
+      "url": "papers/2509.09674/",
+      "arxivUrl": "https://arxiv.org/abs/2509.09674",
+      "date": "2026-12-07",
+      "tags": [
+        "VLA 与策略学习"
+      ]
+    },
+    {
+      "id": "2511.14759",
+      "title": "π*₀.₆: a VLA That Learns From Experience",
+      "url": "papers/2511.14759/",
+      "arxivUrl": "https://arxiv.org/abs/2511.14759",
+      "date": "2026-12-07",
+      "tags": [
+        "VLA 与策略学习"
+      ]
+    },
+    {
+      "id": "2504.16054",
+      "title": "π₀.₅: a Vision-Language-Action Model with Open-World Generalization",
+      "url": "papers/2504.16054/",
+      "arxivUrl": "https://arxiv.org/abs/2504.16054",
+      "date": "2026-12-07",
+      "tags": [
+        "VLA 与策略学习"
+      ]
+    },
+    {
+      "id": "2509.00576",
+      "title": "Galaxea Open-World Dataset and G0 Dual-System VLA Model",
+      "url": "papers/2509.00576/",
+      "arxivUrl": "https://arxiv.org/abs/2509.00576",
+      "date": "2026-12-07",
+      "tags": [
+        "VLA 与策略学习"
+      ]
+    },
+    {
+      "id": "2510.03342",
+      "title": "Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Embodied Reasoning, Thinking, and Motion Transfer",
+      "url": "papers/2510.03342/",
+      "arxivUrl": "https://arxiv.org/abs/2510.03342",
+      "date": "2026-12-07",
+      "tags": [
+        "VLA 与策略学习"
+      ]
+    },
+    {
+      "id": "2601.18692",
+      "title": "A Pragmatic VLA Foundation Model",
+      "url": "papers/2601.18692/",
+      "arxivUrl": "https://arxiv.org/abs/2601.18692",
+      "date": "2026-12-07",
+      "tags": [
+        "VLA 与策略学习"
+      ]
+    },
+    {
+      "id": "2604.15483",
+      "title": "π₀.₇: a Steerable Generalist Robotic Foundation Model with Emergent Capabilities",
+      "url": "papers/2604.15483/",
+      "arxivUrl": "https://arxiv.org/abs/2604.15483",
+      "date": "2026-12-07",
+      "tags": [
+        "VLA 与策略学习"
+      ]
+    },
+    {
+      "id": "2607.06403",
+      "title": "From Foundation to Application: Improving VLA Models in Practice",
+      "url": "papers/2607.06403/",
+      "arxivUrl": "https://arxiv.org/abs/2607.06403",
+      "date": "2026-12-07",
+      "tags": [
+        "VLA 与策略学习"
+      ]
+    },
+    {
+      "id": "2611.40310",
+      "title": "AIRoA MoMa: A Fleet-Scale Platform for Mobile-Manipulation Data Collection, Conversion, and VLA Pre-Training",
+      "url": "papers/2611.40310/",
+      "arxivUrl": "https://arxiv.org/abs/2611.40310",
+      "date": "2026-12-07",
+      "tags": [
+        "VLA 与策略学习"
+      ]
+    },
+    {
+      "id": "2612.03534",
+      "title": "LongContextVLA: Scaling Robot Memory to Hundreds of Images via Reasoning",
+      "url": "papers/2612.03534/",
+      "arxivUrl": "https://arxiv.org/abs/2612.03534",
+      "date": "2026-12-07",
+      "tags": [
+        "VLA 与策略学习"
+      ]
+    },
+    {
+      "id": "2306.03310",
+      "title": "LIBERO: Benchmarking Knowledge Transfer for Lifelong Robot Learning",
+      "url": "papers/2306.03310/",
+      "arxivUrl": "https://arxiv.org/abs/2306.03310",
+      "date": "2026-12-07",
+      "tags": [
+        "VLA 与策略学习"
+      ]
+    },
+    {
+      "id": "2405.05941",
+      "title": "Evaluating Real-World Robot Manipulation Policies in Simulation",
+      "url": "papers/2405.05941/",
+      "arxivUrl": "https://arxiv.org/abs/2405.05941",
+      "date": "2026-12-07",
+      "tags": [
+        "VLA 与策略学习"
+      ]
+    },
+    {
+      "id": "2506.18088",
+      "title": "RoboTwin 2.0: A Scalable Data Generator and Benchmark with Strong Domain Randomization for Robust Bimanual Robotic Manipulation",
+      "url": "papers/2506.18088/",
+      "arxivUrl": "https://arxiv.org/abs/2506.18088",
+      "date": "2026-12-07",
+      "tags": [
+        "VLA 与策略学习"
+      ]
+    },
+    {
+      "id": "2510.03827",
+      "title": "LIBERO-PRO: Towards Robust and Fair Evaluation of Vision-Language-Action Models Beyond Memorization",
+      "url": "papers/2510.03827/",
+      "arxivUrl": "https://arxiv.org/abs/2510.03827",
+      "date": "2026-12-07",
+      "tags": [
+        "VLA 与策略学习"
+      ]
+    },
+    {
+      "id": "2603.04356",
+      "title": "RoboCasa365: A Large-Scale Simulation Framework for Training and Benchmarking Generalist Robots",
+      "url": "papers/2603.04356/",
+      "arxivUrl": "https://arxiv.org/abs/2603.04356",
+      "date": "2026-12-07",
+      "tags": [
+        "VLA 与策略学习"
+      ]
+    },
+    {
+      "id": "2609.16074",
+      "title": "World-Action Models for Robot Learning and Control: A Survey",
+      "url": "papers/2609.16074/",
+      "arxivUrl": "https://arxiv.org/abs/2609.16074",
+      "date": "2026-12-07",
+      "tags": [
+        "世界模型与 WAM"
+      ]
+    },
+    {
+      "id": "2605.12090",
+      "title": "World Action Models: The Next Frontier in Embodied AI",
+      "url": "papers/2605.12090/",
+      "arxivUrl": "https://arxiv.org/abs/2605.12090",
+      "date": "2026-12-07",
+      "tags": [
+        "世界模型与 WAM"
+      ]
+    },
+    {
+      "id": "2605.00080",
+      "title": "World Model for Robot Learning: A Comprehensive Survey",
+      "url": "papers/2605.00080/",
+      "arxivUrl": "https://arxiv.org/abs/2605.00080",
+      "date": "2026-12-07",
+      "tags": [
+        "世界模型与 WAM"
+      ]
+    },
+    {
+      "id": "2609.29669",
+      "title": "Do World Models Make Better Robots? A Survey of Evaluation Benchmarks for Predictive Embodied Intelligence",
+      "url": "papers/2609.29669/",
+      "arxivUrl": "https://arxiv.org/abs/2609.29669",
+      "date": "2026-12-07",
+      "tags": [
+        "世界模型与 WAM"
+      ]
+    },
+    {
+      "id": "1605.07157",
+      "title": "Unsupervised Learning for Physical Interaction through Video Prediction",
+      "url": "papers/1605.07157/",
+      "arxivUrl": "https://arxiv.org/abs/1605.07157",
+      "date": "2026-12-07",
+      "tags": [
+        "世界模型与 WAM"
+      ]
+    },
+    {
+      "id": "1610.00696",
+      "title": "Deep Visual Foresight for Planning Robot Motion",
+      "url": "papers/1610.00696/",
+      "arxivUrl": "https://arxiv.org/abs/1610.00696",
+      "date": "2026-12-07",
+      "tags": [
+        "世界模型与 WAM"
+      ]
+    },
+    {
+      "id": "1811.04551",
+      "title": "Learning Latent Dynamics for Planning from Pixels",
+      "url": "papers/1811.04551/",
+      "arxivUrl": "https://arxiv.org/abs/1811.04551",
+      "date": "2026-12-07",
+      "tags": [
+        "世界模型与 WAM"
+      ]
+    },
+    {
+      "id": "1812.00568",
+      "title": "Visual Foresight: Model-Based Deep Reinforcement Learning for Vision-Based Robotic Control",
+      "url": "papers/1812.00568/",
+      "arxivUrl": "https://arxiv.org/abs/1812.00568",
+      "date": "2026-12-07",
+      "tags": [
+        "世界模型与 WAM"
+      ]
+    },
+    {
+      "id": "1910.11215",
+      "title": "RoboNet: Large-Scale Multi-Robot Learning",
+      "url": "papers/1910.11215/",
+      "arxivUrl": "https://arxiv.org/abs/1910.11215",
+      "date": "2026-12-07",
+      "tags": [
+        "世界模型与 WAM"
+      ]
+    },
+    {
+      "id": "2206.14176",
+      "title": "DayDreamer: World Models for Physical Robot Learning",
+      "url": "papers/2206.14176/",
+      "arxivUrl": "https://arxiv.org/abs/2206.14176",
+      "date": "2026-12-07",
+      "tags": [
+        "世界模型与 WAM"
+      ]
+    },
+    {
+      "id": "2302.00111",
+      "title": "Learning Universal Policies via Text-Guided Video Generation",
+      "url": "papers/2302.00111/",
+      "arxivUrl": "https://arxiv.org/abs/2302.00111",
+      "date": "2026-12-07",
+      "tags": [
+        "世界模型与 WAM"
+      ]
+    },
+    {
+      "id": "2310.06114",
+      "title": "Learning Interactive Real-World Simulators",
+      "url": "papers/2310.06114/",
+      "arxivUrl": "https://arxiv.org/abs/2310.06114",
+      "date": "2026-12-07",
+      "tags": [
+        "世界模型与 WAM"
+      ]
+    },
+    {
+      "id": "2310.10639",
+      "title": "Zero-Shot Robotic Manipulation with Pretrained Image-Editing Diffusion Models",
+      "url": "papers/2310.10639/",
+      "arxivUrl": "https://arxiv.org/abs/2310.10639",
+      "date": "2026-12-07",
+      "tags": [
+        "世界模型与 WAM"
+      ]
+    },
+    {
+      "id": "2312.13139",
+      "title": "Unleashing Large-Scale Video Generative Pre-training for Visual Robot Manipulation",
+      "url": "papers/2312.13139/",
+      "arxivUrl": "https://arxiv.org/abs/2312.13139",
+      "date": "2026-12-07",
+      "tags": [
+        "世界模型与 WAM"
+      ]
+    },
+    {
+      "id": "2404.12377",
+      "title": "RoboDreamer: Learning Compositional World Models for Robot Imagination",
+      "url": "papers/2404.12377/",
+      "arxivUrl": "https://arxiv.org/abs/2404.12377",
+      "date": "2026-12-07",
+      "tags": [
+        "世界模型与 WAM"
+      ]
+    },
+    {
+      "id": "2410.11758",
+      "title": "Latent Action Pretraining from Videos",
+      "url": "papers/2410.11758/",
+      "arxivUrl": "https://arxiv.org/abs/2410.11758",
+      "date": "2026-12-07",
+      "tags": [
+        "世界模型与 WAM"
+      ]
+    },
+    {
+      "id": "2411.04983",
+      "title": "DINO-WM: World Models on Pre-trained Visual Features enable Zero-shot Planning",
+      "url": "papers/2411.04983/",
+      "arxivUrl": "https://arxiv.org/abs/2411.04983",
+      "date": "2026-12-07",
+      "tags": [
+        "世界模型与 WAM"
+      ]
+    },
+    {
+      "id": "2411.09153",
+      "title": "VidMan: Exploiting Implicit Dynamics from Video Diffusion Model for Effective Robot Manipulation",
+      "url": "papers/2411.09153/",
+      "arxivUrl": "https://arxiv.org/abs/2411.09153",
+      "date": "2026-12-07",
+      "tags": [
+        "世界模型与 WAM"
+      ]
+    },
+    {
+      "id": "2501.09781",
+      "title": "VideoWorld: Exploring Knowledge Learning from Unlabeled Videos",
+      "url": "papers/2501.09781/",
+      "arxivUrl": "https://arxiv.org/abs/2501.09781",
+      "date": "2026-12-07",
+      "tags": [
+        "世界模型与 WAM"
+      ]
+    },
+    {
+      "id": "2505.12705",
+      "title": "DreamGen: Unlocking Generalization in Robot Learning through Video World Models",
+      "url": "papers/2505.12705/",
+      "arxivUrl": "https://arxiv.org/abs/2505.12705",
+      "date": "2026-12-07",
+      "tags": [
+        "世界模型与 WAM"
+      ]
+    },
+    {
+      "id": "2506.09985",
+      "title": "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning",
+      "url": "papers/2506.09985/",
+      "arxivUrl": "https://arxiv.org/abs/2506.09985",
+      "date": "2026-12-07",
+      "tags": [
+        "世界模型与 WAM"
+      ]
+    },
+    {
+      "id": "2508.00795",
+      "title": "Video Generators are Robot Policies",
+      "url": "papers/2508.00795/",
+      "arxivUrl": "https://arxiv.org/abs/2508.00795",
+      "date": "2026-12-07",
+      "tags": [
+        "世界模型与 WAM"
+      ]
+    },
+    {
+      "id": "2508.05635",
+      "title": "Genie Envisioner: A Unified World Foundation Platform for Robotic Manipulation",
+      "url": "papers/2508.05635/",
+      "arxivUrl": "https://arxiv.org/abs/2508.05635",
+      "date": "2026-12-07",
+      "tags": [
+        "世界模型与 WAM"
+      ]
+    },
+    {
+      "id": "2512.06963",
+      "title": "VideoVLA: Video Generators Can Be Generalizable Robot Manipulators",
+      "url": "papers/2512.06963/",
+      "arxivUrl": "https://arxiv.org/abs/2512.06963",
+      "date": "2026-12-07",
+      "tags": [
+        "世界模型与 WAM"
+      ]
+    },
+    {
+      "id": "2512.13030",
+      "title": "Motus: A Unified Latent Action World Model",
+      "url": "papers/2512.13030/",
+      "arxivUrl": "https://arxiv.org/abs/2512.13030",
+      "date": "2026-12-07",
+      "tags": [
+        "世界模型与 WAM"
+      ]
+    },
+    {
+      "id": "2512.15692",
+      "title": "mimic-video: Video-Action Models for Generalizable Robot Control Beyond VLAs",
+      "url": "papers/2512.15692/",
+      "arxivUrl": "https://arxiv.org/abs/2512.15692",
+      "date": "2026-12-07",
+      "tags": [
+        "世界模型与 WAM"
+      ]
+    },
+    {
+      "id": "2601.16163",
+      "title": "Cosmos Policy: Fine-Tuning Video Models for Visuomotor Control and Planning",
+      "url": "papers/2601.16163/",
+      "arxivUrl": "https://arxiv.org/abs/2601.16163",
+      "date": "2026-12-07",
+      "tags": [
+        "世界模型与 WAM"
+      ]
+    },
+    {
+      "id": "2601.21998",
+      "title": "Causal World Modeling for Robot Control",
+      "url": "papers/2601.21998/",
+      "arxivUrl": "https://arxiv.org/abs/2601.21998",
+      "date": "2026-12-07",
+      "tags": [
+        "世界模型与 WAM"
+      ]
+    },
+    {
+      "id": "2602.06949",
+      "title": "DreamDojo: A Generalist Robot World Model from Large-Scale Human Videos",
+      "url": "papers/2602.06949/",
+      "arxivUrl": "https://arxiv.org/abs/2602.06949",
+      "date": "2026-12-07",
+      "tags": [
+        "世界模型与 WAM"
+      ]
+    },
+    {
+      "id": "2602.15922",
+      "title": "World Action Models are Zero-shot Policies",
+      "url": "papers/2602.15922/",
+      "arxivUrl": "https://arxiv.org/abs/2602.15922",
+      "date": "2026-12-07",
+      "tags": [
+        "世界模型与 WAM"
+      ]
+    },
+    {
+      "id": "2603.16666",
+      "title": "Fast-WAM: Do World Action Models Need Test-time Future Imagination?",
+      "url": "papers/2603.16666/",
+      "arxivUrl": "https://arxiv.org/abs/2603.16666",
+      "date": "2026-12-07",
+      "tags": [
+        "世界模型与 WAM"
+      ]
+    },
+    {
+      "id": "2606.05254",
+      "title": "Flash-WAM: Modality-Aware Distillation for World Action Models",
+      "url": "papers/2606.05254/",
+      "arxivUrl": "https://arxiv.org/abs/2606.05254",
+      "date": "2026-12-07",
+      "tags": [
+        "世界模型与 WAM"
+      ]
+    },
+    {
+      "id": "2608.02365",
+      "title": "Faster-WAM: Do World Action Models Need Deep Action Modules?",
+      "url": "papers/2608.02365/",
+      "arxivUrl": "https://arxiv.org/abs/2608.02365",
+      "date": "2026-12-07",
+      "tags": [
+        "世界模型与 WAM"
+      ]
+    },
+    {
+      "id": "2612.00657",
+      "title": "Reciprocal World-Action Pretraining for Action-Only Control Across Embodiments",
+      "url": "papers/2612.00657/",
+      "arxivUrl": "https://arxiv.org/abs/2612.00657",
+      "date": "2026-12-07",
+      "tags": [
+        "世界模型与 WAM"
+      ]
+    },
+    {
+      "id": "2604.26694",
+      "title": "Unified 4D World Action Modeling from Video Priors with Asynchronous Denoising",
+      "url": "papers/2604.26694/",
+      "arxivUrl": "https://arxiv.org/abs/2604.26694",
+      "date": "2026-12-07",
+      "tags": [
+        "世界模型与 WAM"
+      ]
+    },
+    {
+      "id": "2605.10942",
+      "title": "HarmoWAM: Harmonizing Generalizable and Precise Manipulation via Adaptive World Action Models",
+      "url": "papers/2605.10942/",
+      "arxivUrl": "https://arxiv.org/abs/2605.10942",
+      "date": "2026-12-07",
+      "tags": [
+        "世界模型与 WAM"
+      ]
+    },
+    {
+      "id": "2606.26663",
+      "title": "Tactile-WAM: Touch-Aware World Action Model with Tactile Asymmetric Attention",
+      "url": "papers/2606.26663/",
+      "arxivUrl": "https://arxiv.org/abs/2606.26663",
+      "date": "2026-12-07",
+      "tags": [
+        "世界模型与 WAM"
+      ]
+    },
+    {
+      "id": "2607.08639",
+      "title": "Native Video-Action Pretraining for Generalizable Robot Control",
+      "url": "papers/2607.08639/",
+      "arxivUrl": "https://arxiv.org/abs/2607.08639",
+      "date": "2026-12-07",
+      "tags": [
+        "世界模型与 WAM"
+      ]
+    },
+    {
+      "id": "2611.37674",
+      "title": "M-WAM: Motion-Centric World Action Model",
+      "url": "papers/2611.37674/",
+      "arxivUrl": "https://arxiv.org/abs/2611.37674",
+      "date": "2026-12-07",
+      "tags": [
+        "世界模型与 WAM"
+      ]
+    },
+    {
+      "id": "2608.04657",
+      "title": "MobileWAM: Bridging World Action Models to Mobile Manipulation with Chain-of-Foresight",
+      "url": "papers/2608.04657/",
+      "arxivUrl": "https://arxiv.org/abs/2608.04657",
+      "date": "2026-12-07",
+      "tags": [
+        "世界模型与 WAM"
+      ]
+    },
+    {
+      "id": "2608.20114",
+      "title": "DECOWAM: Decoupled Whole-Body World-Action Model for Legged Mobile Manipulation",
+      "url": "papers/2608.20114/",
+      "arxivUrl": "https://arxiv.org/abs/2608.20114",
+      "date": "2026-12-07",
+      "tags": [
+        "世界模型与 WAM"
+      ]
+    },
+    {
+      "id": "2609.18197",
+      "title": "WholeBodyWAM: Learning Whole-Body World Action Models with Scalable Motion Priors",
+      "url": "papers/2609.18197/",
+      "arxivUrl": "https://arxiv.org/abs/2609.18197",
+      "date": "2026-12-07",
+      "tags": [
+        "世界模型与 WAM"
+      ]
+    },
+    {
+      "id": "2609.23578",
+      "title": "AR-WAM: A Visual-Conditioned Agent-Ready World Action Model for Robotic Manipulation",
+      "url": "papers/2609.23578/",
+      "arxivUrl": "https://arxiv.org/abs/2609.23578",
+      "date": "2026-12-07",
+      "tags": [
+        "世界模型与 WAM"
+      ]
+    },
+    {
+      "id": "2610.08119",
+      "title": "AutodidactWAM: Cross-Modal Self-Distillation from Generated Video to Robot Actions",
+      "url": "papers/2610.08119/",
+      "arxivUrl": "https://arxiv.org/abs/2610.08119",
+      "date": "2026-12-07",
+      "tags": [
+        "世界模型与 WAM"
+      ]
+    },
+    {
+      "id": "2611.03585",
+      "title": "Seeing Through the Illusion: Test-Time Scaling for World Action Models",
+      "url": "papers/2611.03585/",
+      "arxivUrl": "https://arxiv.org/abs/2611.03585",
+      "date": "2026-12-07",
+      "tags": [
+        "世界模型与 WAM"
+      ]
+    },
+    {
+      "id": "2402.02385",
+      "title": "A Survey on Robotics with Foundation Models: toward Embodied AI",
+      "url": "papers/2402.02385/",
+      "arxivUrl": "https://arxiv.org/abs/2402.02385",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2508.05294",
+      "title": "Towards Embodied Agentic AI: Review and Classification of LLM- and VLM-Driven Robot Autonomy and Interaction",
+      "url": "papers/2508.05294/",
+      "arxivUrl": "https://arxiv.org/abs/2508.05294",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2610.23319",
+      "title": "From Sliding Windows to Self-evolving Lifelong Memory: A Dual-perspective Survey of Memory Paradigms for Long-Horizon Robotics VLA Models",
+      "url": "papers/2610.23319/",
+      "arxivUrl": "https://arxiv.org/abs/2610.23319",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2606.05660",
+      "title": "Safe Embodied AI for Long-horizon Tasks: A Cross-layer Analysis of Robotic Manipulation",
+      "url": "papers/2606.05660/",
+      "arxivUrl": "https://arxiv.org/abs/2606.05660",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "1912.01734",
+      "title": "ALFRED: A Benchmark for Interpreting Grounded Instructions for Everyday Tasks",
+      "url": "papers/1912.01734/",
+      "arxivUrl": "https://arxiv.org/abs/1912.01734",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2110.07342",
+      "title": "FILM: Following Instructions in Language with Modular Methods",
+      "url": "papers/2110.07342/",
+      "arxivUrl": "https://arxiv.org/abs/2110.07342",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2209.11302",
+      "title": "ProgPrompt: Generating Situated Robot Task Plans using Large Language Models",
+      "url": "papers/2209.11302/",
+      "arxivUrl": "https://arxiv.org/abs/2209.11302",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2212.04088",
+      "title": "LLM-Planner: Few-Shot Grounded Planning for Embodied Agents with Large Language Models",
+      "url": "papers/2212.04088/",
+      "arxivUrl": "https://arxiv.org/abs/2212.04088",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2303.12153",
+      "title": "Text2Motion: From Natural Language Instructions to Feasible Plans",
+      "url": "papers/2303.12153/",
+      "arxivUrl": "https://arxiv.org/abs/2303.12153",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2307.06135",
+      "title": "SayPlan: Grounding Large Language Models using 3D Scene Graphs for Scalable Robot Task Planning",
+      "url": "papers/2307.06135/",
+      "arxivUrl": "https://arxiv.org/abs/2307.06135",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2403.03174",
+      "title": "MOKA: Open-World Robotic Manipulation through Mark-Based Visual Prompting",
+      "url": "papers/2403.03174/",
+      "arxivUrl": "https://arxiv.org/abs/2403.03174",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2611.03584",
+      "title": "TAMPAgent: Agentic Belief-Space Planning for Mobile Manipulation",
+      "url": "papers/2611.03584/",
+      "arxivUrl": "https://arxiv.org/abs/2611.03584",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2210.05714",
+      "title": "Visual Language Maps for Robot Navigation",
+      "url": "papers/2210.05714/",
+      "arxivUrl": "https://arxiv.org/abs/2210.05714",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2309.16650",
+      "title": "ConceptGraphs: Open-Vocabulary 3D Scene Graphs for Perception and Planning",
+      "url": "papers/2309.16650/",
+      "arxivUrl": "https://arxiv.org/abs/2309.16650",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2305.05658",
+      "title": "TidyBot: Personalized Robot Assistance with Large Language Models",
+      "url": "papers/2305.05658/",
+      "arxivUrl": "https://arxiv.org/abs/2305.05658",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2306.11565",
+      "title": "HomeRobot: Open-Vocabulary Mobile Manipulation",
+      "url": "papers/2306.11565/",
+      "arxivUrl": "https://arxiv.org/abs/2306.11565",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2401.12202",
+      "title": "OK-Robot: What Really Matters in Integrating Open-Knowledge Models for Robotics",
+      "url": "papers/2401.12202/",
+      "arxivUrl": "https://arxiv.org/abs/2401.12202",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2506.04217",
+      "title": "OWMM-Agent: Open World Mobile Manipulation With Multi-modal Agentic Data Synthesis",
+      "url": "papers/2506.04217/",
+      "arxivUrl": "https://arxiv.org/abs/2506.04217",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2509.09332",
+      "title": "OmniEVA: Embodied Versatile Planner via Task-Adaptive 3D-Grounded and Embodiment-aware Reasoning",
+      "url": "papers/2509.09332/",
+      "arxivUrl": "https://arxiv.org/abs/2509.09332",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2307.01928",
+      "title": "Robots That Ask For Help: Uncertainty Alignment for Large Language Model Planners",
+      "url": "papers/2307.01928/",
+      "arxivUrl": "https://arxiv.org/abs/2307.01928",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2406.18746",
+      "title": "Lifelong Robot Library Learning: Bootstrapping Composable and Generalizable Skills for Embodied Control with Language Models",
+      "url": "papers/2406.18746/",
+      "arxivUrl": "https://arxiv.org/abs/2406.18746",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2411.00081",
+      "title": "PARTNR: A Benchmark for Planning and Reasoning in Embodied Multi-agent Tasks",
+      "url": "papers/2411.00081/",
+      "arxivUrl": "https://arxiv.org/abs/2411.00081",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2511.18112",
+      "title": "EchoVLA: Robotic Vision-Language-Action Model with Synergistic Declarative Memory for Mobile Manipulation",
+      "url": "papers/2511.18112/",
+      "arxivUrl": "https://arxiv.org/abs/2511.18112",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2605.14504",
+      "title": "When Robots Do the Chores: A Benchmark and Agent for Long-Horizon Household Task Execution",
+      "url": "papers/2605.14504/",
+      "arxivUrl": "https://arxiv.org/abs/2605.14504",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2606.18847",
+      "title": "WorldLines: Benchmarking and Modeling Long-Horizon Stateful Embodied Agents",
+      "url": "papers/2606.18847/",
+      "arxivUrl": "https://arxiv.org/abs/2606.18847",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2607.13653",
+      "title": "Exploratory, Communicative, and Deployable: Vision-Driven Embodied Agents for Open-World Mobile Manipulation",
+      "url": "papers/2607.13653/",
+      "arxivUrl": "https://arxiv.org/abs/2607.13653",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2612.04008",
+      "title": "Cog-WM LHMM: Long-Horizon Mobile Manipulation with Explicit Memory and Predictive Supervision",
+      "url": "papers/2612.04008/",
+      "arxivUrl": "https://arxiv.org/abs/2612.04008",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2306.15724",
+      "title": "REFLECT: Summarizing Robot Experiences for Failure Explanation and Correction",
+      "url": "papers/2306.15724/",
+      "arxivUrl": "https://arxiv.org/abs/2306.15724",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2505.12224",
+      "title": "RoboFAC: A Comprehensive Framework for Robotic Failure Analysis and Correction",
+      "url": "papers/2505.12224/",
+      "arxivUrl": "https://arxiv.org/abs/2505.12224",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2606.21386",
+      "title": "VLA-FAIL: Efficient Task Failure Detection for Finetuned Vision-Language-Action Models",
+      "url": "papers/2606.21386/",
+      "arxivUrl": "https://arxiv.org/abs/2606.21386",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2606.23085",
+      "title": "Foresight: Failure Detection for Long-Horizon Robotic Manipulation with Action-Conditioned World Model Latents",
+      "url": "papers/2606.23085/",
+      "arxivUrl": "https://arxiv.org/abs/2606.23085",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2609.22538",
+      "title": "FRAMES: Failure Recovery And Monitoring of Embodied Skills for Humanoid Loco-Manipulation",
+      "url": "papers/2609.22538/",
+      "arxivUrl": "https://arxiv.org/abs/2609.22538",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2608.26645",
+      "title": "FLARE: A Failure-Aware Framework for Autonomous Correction and Recovery in Visual-Language Robotic Manipulation",
+      "url": "papers/2608.26645/",
+      "arxivUrl": "https://arxiv.org/abs/2608.26645",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2607.21725",
+      "title": "Addressing the Orchestration Gap in Generalist Robots via Physical Agency",
+      "url": "papers/2607.21725/",
+      "arxivUrl": "https://arxiv.org/abs/2607.21725",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2612.06958",
+      "title": "Genie Master-Harness: An Embodied Continual Harness for Persistent Multi-Robot Work",
+      "url": "papers/2612.06958/",
+      "arxivUrl": "https://arxiv.org/abs/2612.06958",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2502.09560",
+      "title": "EmbodiedBench: Comprehensive Benchmarking Multi-modal Large Language Models for Vision-Driven Embodied Agents",
+      "url": "papers/2502.09560/",
+      "arxivUrl": "https://arxiv.org/abs/2502.09560",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2610.05013",
+      "title": "EMBER-Bench: Benchmarking Cross-Event Causal Memory in Long-Horizon Embodied Tasks",
+      "url": "papers/2610.05013/",
+      "arxivUrl": "https://arxiv.org/abs/2610.05013",
+      "date": "2026-12-07",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
       "id": "source:8827aad4505e69ef98eb5a35",
       "title": "4. Gemini Robotics 2.5：官方产品技术发布",
       "kind": "announcement",

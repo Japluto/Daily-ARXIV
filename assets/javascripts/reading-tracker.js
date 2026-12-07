@@ -78,9 +78,95 @@
     document.querySelectorAll("[data-reading-detail]").forEach(node => {
       if (!node.querySelector(".reading-controls")) node.append(controls(node.dataset.readingDetail));
     });
+    document.querySelectorAll("[data-collection-report]").forEach(initCollection);
+  }
+  function initCollection(report) {
+    if (report.collectionEntries) return;
+    const cards = [...report.querySelectorAll("[data-entry-id]")];
+    if (!cards.length) return;
+    report.collectionEntries = cards.map((card, rank) => ({card, rank}));
+    const panel = element("div", undefined, "reading-filter collection-filter");
+    report.before(panel);
+    function field(key, label, values) {
+      const wrapper = element("label", label + " ");
+      const input = element(values ? "select" : "input");
+      if (values) for (const [value, text] of values) {
+        const option = element("option", text); option.value = value; input.append(option);
+      }
+      else { input.type = "search"; input.placeholder = "标题、标签、分析"; }
+      input.dataset.collectionFilter = key;
+      wrapper.append(input); panel.append(wrapper);
+    }
+    function choices(key) {
+      return [["", "全部"], ...[...new Set(cards.flatMap(c => key === "year" ? c.dataset.entryPublished.slice(0, 4) :
+        key === "entryChapter" && report.hasAttribute("data-collection-all") ? c.dataset[key].split(" / ") : c.dataset[key]))]
+        .map(v => [v, v])];
+    }
+    field("query", "查找");
+    field("state", "阅读状态", [["", "全部"], ["unread", "未读"], ["deep", "精读"], ["star", "★ 核心必读"]]);
+    field("chapter", report.hasAttribute("data-collection-all") ? "专题" : "章节", choices("entryChapter"));
+    field("type", "类型", choices("entryPaperType"));
+    field("year", "年份", choices("year"));
+    field("sort", "排序", [["", "原文顺序"], ["new", "首发时间（新到旧）"]]);
+    const exports = element("div", undefined, "reading-transfer");
+    for (const [key, label] of [["all", "全部"], ["unread", "未读"], ["deep", "精读"], ["star", "核心必读"], ["visible", "筛选结果"]]) {
+      const button = element("button", "导出" + label);
+      button.type = "button"; button.dataset.collectionExport = key; exports.append(button);
+    }
+    panel.append(exports, element("span", "", "collection-count"));
+    report.collectionPanel = panel;
+    panel.addEventListener("input", render);
+  }
+  function collectionMatches(mode, card, state) {
+    const record = S.get(state, card.dataset.entryId);
+    return mode === "unread" ? !record.read : mode === "deep" ? record.deepRead :
+      mode === "star" ? card.dataset.entryStar === "True" : mode === "visible" ? !card.hidden : true;
+  }
+  function renderCollections(state) {
+    function progress(node, ids) {
+      const records = ids.map(id => S.get(state, id));
+      const read = records.filter(v => v.read).length;
+      node.textContent = " 已读 " + read + " / " + records.length + " · 未读 " +
+        (records.length - read) + " · 精读 " + records.filter(v => v.deepRead).length;
+    }
+    document.querySelectorAll("[data-collection-progress]").forEach(n => progress(n, n.dataset.collectionProgress.split(" ")));
+    document.querySelectorAll(".collection-route-progress").forEach(n =>
+      progress(n, [...n.parentElement.querySelectorAll("[data-route-id]")].map(a => a.dataset.routeId)));
+    document.querySelectorAll("[data-collection-report]").forEach(report => {
+      if (!report.collectionEntries) return;
+      const panel = report.collectionPanel;
+      const f = Object.fromEntries([...panel.querySelectorAll("[data-collection-filter]")].map(n => [n.dataset.collectionFilter, n.value]));
+      const buckets = new Map();
+      let visible = 0;
+      for (const item of report.collectionEntries) {
+        const card = item.card, d = card.dataset;
+        const chapters = report.hasAttribute("data-collection-all") ? d.entryChapter.split(" / ") : [d.entryChapter];
+        card.hidden = !collectionMatches(f.state, card, state) || Boolean(f.chapter && !chapters.includes(f.chapter)) ||
+          Boolean(f.type && d.entryPaperType !== f.type) || Boolean(f.year && !d.entryPublished.startsWith(f.year)) ||
+          Boolean(f.query && !card.textContent.toLowerCase().includes(f.query.trim().toLowerCase()));
+        if (!card.hidden) visible++;
+        const key = report.hasAttribute("data-collection-all") ? "" : d.entryChapter;
+        if (!buckets.has(key)) buckets.set(key, []);
+        buckets.get(key).push(item);
+      }
+      if (report.dataset.collectionSort !== f.sort) {
+        for (const items of buckets.values()) {
+          const current = [...items].sort((a,b) => a.card.compareDocumentPosition(b.card) & Node.DOCUMENT_POSITION_FOLLOWING ? -1 : 1);
+          const sorted = [...items].sort((a,b) => (f.sort === "new" ? b.card.dataset.entryPublished.localeCompare(a.card.dataset.entryPublished) : 0) || a.rank-b.rank);
+          const markers = current.map(({card}) => {
+            const marker = document.createComment("collection entry");
+            card.replaceWith(marker); return marker;
+          });
+          markers.forEach((m, i) => m.replaceWith(sorted[i].card));
+        }
+        report.dataset.collectionSort = f.sort;
+      }
+      panel.querySelector(".collection-count").textContent = visible ? "显示 " + visible + " / " + report.collectionEntries.length + " 篇" : "没有符合当前条件的论文";
+    });
   }
   function render() {
     const state = load();
+    renderCollections(state);
     if (storageError) status(storageError);
     document.querySelectorAll(".reading-controls").forEach(box => {
       const record = S.get(state, box.dataset.readingId);
@@ -195,6 +281,20 @@
         const names = {state: "reading-state.md", unread: "unread-papers.md", deep: "deep-reading.md"};
         download(names[type], S.exportMarkdown(state, catalog, type, base.href));
       }
+      if (button.dataset.collectionExport) {
+        const report = button.closest(".collection-filter").nextElementSibling;
+        const state = load();
+        if (storageError) throw new Error(storageError);
+        const mode = button.dataset.collectionExport;
+        const cards = [...report.querySelectorAll("[data-entry-id]")].filter(card => collectionMatches(mode, card, state));
+        const lines = cards.map(card => {
+          const d = card.dataset, record = S.get(state, d.entryId);
+          const title = d.entryTitle.replace(/[\\[\]]/g, "\\$&");
+          return "- [" + (record.read ? "x" : " ") + "] " + title + " · " + d.entryChapter + " · " +
+            d.entryPaperType + "\n  - 原文 " + d.entrySourceUrl + "\n  - " + d.entryReason + "\n";
+        });
+        download("collection-" + mode + ".md", "# 专题论文清单\n\n" + lines.join("\n"));
+      }
       if (button.dataset.readingRaw) download("reading-state-raw.json", raw() || "{}", "application/json");
       if (button.dataset.readingApply) {
         if (raw() !== pendingRaw) { preview(); status("本地状态已变化，请重新检查预览后确认"); return; }
@@ -209,7 +309,7 @@
     } catch (error) { status(error.message); }
   });
   document.addEventListener("change", async event => {
-    if (event.target.dataset.readingFilter) render();
+    if (event.target.dataset.readingFilter || event.target.dataset.collectionFilter) render();
     if (event.target.matches("[data-reading-import]")) {
       const file = event.target.files[0];
       if (!file) return;

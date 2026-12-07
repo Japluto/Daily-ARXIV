@@ -107,3 +107,28 @@
   .paper-card { padding: .85rem; }
   .card-kicker { flex-wrap: wrap; }
 }
+.collection-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: .8rem;
+}
+.collection-paper {
+  border-bottom: 1px solid var(--md-default-fg-color--lightest);
+  padding: .6rem .25rem;
+  overflow-wrap: anywhere;
+}
+.collection-paper[hidden] { display: none; }
+.collection-routes, .collection-filter {
+  padding: .65rem;
+  background: var(--md-code-bg-color);
+  border-radius: .3rem;
+}
+.collection-filter label { margin: .15rem .35rem .15rem 0; }
+.collection-filter input, .collection-filter select {
+  color: var(--md-default-fg-color);
+  background: var(--md-default-bg-color);
+  border: 1px solid var(--md-default-fg-color--lightest);
+  max-width: 100%;
+  padding: .15rem .2rem;
+}
+.collection-route-progress { color: var(--md-default-fg-color--light); }

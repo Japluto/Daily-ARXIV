@@ -1,6 +1,12 @@
 {
-  "content_sha256": "525d63fc39e59227fb0b49d00cedc64730320c3a09d670fc20233358caad6a81",
+  "content_sha256": "5d4cd7ecb1f105c6e80f60636f83cc436312a634ab512430c62b9a24ea6a3517",
   "latest_issue": "2026-12-07",
   "latest_checked_issue": "2026-12-07",
-  "papers": 372
+  "papers": 555,
+  "collections": [
+    "agentic",
+    "rua",
+    "vla",
+    "wam"
+  ]
 }
