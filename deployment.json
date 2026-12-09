@@ -1,8 +1,8 @@
 {
-  "content_sha256": "cf251b6c2fc286176b13d64d424041f5d5f367b31e1e5bee5e201941d8dc79d8",
-  "latest_issue": "2026-12-08",
-  "latest_checked_issue": "2026-12-08",
-  "papers": 565,
+  "content_sha256": "ea098e958d0bd7badafa9bfcff79927d4239816e7f398c63f24ce3966da1666d",
+  "latest_issue": "2026-12-09",
+  "latest_checked_issue": "2026-12-09",
+  "papers": 574,
   "collections": [
     "agentic",
     "rua",
