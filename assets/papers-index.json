@@ -2,6 +2,112 @@
   "schemaVersion": 1,
   "papers": [
     {
+      "id": "2612.17172",
+      "title": "PyRUA-Coder 1.0：把必要的判断留在机器人代码里",
+      "url": "papers/2612.17172/",
+      "arxivUrl": "https://arxiv.org/abs/2612.17172",
+      "date": "2026-12-12",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2612.16912",
+      "title": "CodeScaff：让代码教会移动双臂策略，而不是让代码一直控制机器人",
+      "url": "papers/2612.16912/",
+      "arxivUrl": "https://arxiv.org/abs/2612.16912",
+      "date": "2026-12-12",
+      "tags": [
+        "智能体与程序学习",
+        "记忆与技能"
+      ]
+    },
+    {
+      "id": "2612.16633",
+      "title": "PhAIL：在同一套真机任务上比较通用模型、VLA 与人类",
+      "url": "papers/2612.16633/",
+      "arxivUrl": "https://arxiv.org/abs/2612.16633",
+      "date": "2026-12-12",
+      "tags": [
+        "VLA 与策略学习",
+        "世界模型与 WAM"
+      ]
+    },
+    {
+      "id": "2612.16866",
+      "title": "REVEAL：看不清物体时，让灵巧手主动换个视角",
+      "url": "papers/2612.16866/",
+      "arxivUrl": "https://arxiv.org/abs/2612.16866",
+      "date": "2026-12-12",
+      "tags": [
+        "智能体与程序学习",
+        "记忆与技能"
+      ]
+    },
+    {
+      "id": "2612.16268",
+      "title": "INOVG：通往目标的路被堵住时，是否值得动手？",
+      "url": "papers/2612.16268/",
+      "arxivUrl": "https://arxiv.org/abs/2612.16268",
+      "date": "2026-12-12",
+      "tags": [
+        "智能体与程序学习",
+        "移动操作"
+      ]
+    },
+    {
+      "id": "2612.16278",
+      "title": "SAVER：先判断偏在哪里，再做局部恢复",
+      "url": "papers/2612.16278/",
+      "arxivUrl": "https://arxiv.org/abs/2612.16278",
+      "date": "2026-12-12",
+      "tags": [
+        "VLA 与策略学习"
+      ]
+    },
+    {
+      "id": "2612.17132",
+      "title": "WM4VLA：预测动作真正开始时机器人会看到什么",
+      "url": "papers/2612.17132/",
+      "arxivUrl": "https://arxiv.org/abs/2612.17132",
+      "date": "2026-12-12",
+      "tags": [
+        "VLA 与策略学习",
+        "世界模型与 WAM"
+      ]
+    },
+    {
+      "id": "2612.16356",
+      "title": "Unified-RUA：同一模型什么时候推理，什么时候直接出连续动作",
+      "url": "papers/2612.16356/",
+      "arxivUrl": "https://arxiv.org/abs/2612.16356",
+      "date": "2026-12-12",
+      "tags": [
+        "VLA 与策略学习"
+      ]
+    },
+    {
+      "id": "2612.16041",
+      "title": "BodyHarness：让视觉语言模型预看并修正人形机器人的动作",
+      "url": "papers/2612.16041/",
+      "arxivUrl": "https://arxiv.org/abs/2612.16041",
+      "date": "2026-12-12",
+      "tags": [
+        "世界模型与 WAM",
+        "移动操作"
+      ]
+    },
+    {
+      "id": "2612.16256",
+      "title": "GeoAlign-WAM：训练时用未来几何监督动作，部署时删掉预测分支",
+      "url": "papers/2612.16256/",
+      "arxivUrl": "https://arxiv.org/abs/2612.16256",
+      "date": "2026-12-12",
+      "tags": [
+        "世界模型与 WAM"
+      ]
+    },
+    {
       "id": "2612.14377",
       "title": "MobileRUA：家庭移动操作需要两层动作接口",
       "url": "papers/2612.14377/",
