@@ -2,6 +2,158 @@
   "schemaVersion": 1,
   "papers": [
     {
+      "id": "2612.16165",
+      "title": "SafeHive：让移动机械臂记住前序任务留下的风险",
+      "url": "papers/2612.16165/",
+      "arxivUrl": "https://arxiv.org/abs/2612.16165",
+      "date": "2026-12-14",
+      "tags": [
+        "智能体与程序学习",
+        "记忆与技能",
+        "移动操作"
+      ]
+    },
+    {
+      "id": "2612.15277",
+      "title": "Steer-S1：让世界动作模型读懂上层模型给的目标框与运动路径",
+      "url": "papers/2612.15277/",
+      "arxivUrl": "https://arxiv.org/abs/2612.15277",
+      "date": "2026-12-14",
+      "tags": [
+        "世界模型与 WAM",
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2612.16223",
+      "title": "LabFixer：在抓取或放置出错时暂时接管，再把控制交还原策略",
+      "url": "papers/2612.16223/",
+      "arxivUrl": "https://arxiv.org/abs/2612.16223",
+      "date": "2026-12-14",
+      "tags": [
+        "VLA 与策略学习",
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2612.16584",
+      "title": "ASRC：一台真机如何与并行仿真一起微调策略",
+      "url": "papers/2612.16584/",
+      "arxivUrl": "https://arxiv.org/abs/2612.16584",
+      "date": "2026-12-14",
+      "tags": [
+        "VLA 与策略学习"
+      ]
+    },
+    {
+      "id": "2612.15208",
+      "title": "Genius-Holo：把语义理解、未来预测和动作生成放进同一个模型",
+      "url": "papers/2612.15208/",
+      "arxivUrl": "https://arxiv.org/abs/2612.15208",
+      "date": "2026-12-14",
+      "tags": [
+        "VLA 与策略学习",
+        "世界模型与 WAM"
+      ]
+    },
+    {
+      "id": "2612.16279",
+      "title": "四足移动抓取：让底座知道机械臂还差多少才能够到目标",
+      "url": "papers/2612.16279/",
+      "arxivUrl": "https://arxiv.org/abs/2612.16279",
+      "date": "2026-12-14",
+      "tags": [
+        "移动操作"
+      ]
+    },
+    {
+      "id": "2612.16123",
+      "title": "How Far Next：用夹爪反馈决定一段动作执行多久",
+      "url": "papers/2612.16123/",
+      "arxivUrl": "https://arxiv.org/abs/2612.16123",
+      "date": "2026-12-14",
+      "tags": [
+        "VLA 与策略学习"
+      ]
+    },
+    {
+      "id": "2612.17206",
+      "title": "WarpGeo-VLA：用未来视角的几何预测修正语言导航动作",
+      "url": "papers/2612.17206/",
+      "arxivUrl": "https://arxiv.org/abs/2612.17206",
+      "date": "2026-12-14",
+      "tags": [
+        "VLA 与策略学习",
+        "VLN · 视觉语言导航"
+      ]
+    },
+    {
+      "id": "2612.17072",
+      "title": "OpenSauce：一台机器人积累的经验，换一台还能用多少？",
+      "url": "papers/2612.17072/",
+      "arxivUrl": "https://arxiv.org/abs/2612.17072",
+      "date": "2026-12-13",
+      "tags": [
+        "智能体与程序学习",
+        "记忆与技能"
+      ]
+    },
+    {
+      "id": "2612.13192",
+      "title": "GraphGit：让机器人记住发生过什么，以及是谁做的",
+      "url": "papers/2612.13192/",
+      "arxivUrl": "https://arxiv.org/abs/2612.13192",
+      "date": "2026-12-13",
+      "tags": [
+        "VLA 与策略学习",
+        "世界模型与 WAM",
+        "智能体与程序学习",
+        "记忆与技能"
+      ]
+    },
+    {
+      "id": "2612.17052",
+      "title": "Diagnose Before You Distill：WAM 加速前，先测不蒸馏能走多远",
+      "url": "papers/2612.17052/",
+      "arxivUrl": "https://arxiv.org/abs/2612.17052",
+      "date": "2026-12-13",
+      "tags": [
+        "世界模型与 WAM"
+      ]
+    },
+    {
+      "id": "2612.16143",
+      "title": "VSAS／AVS：机器人反复做无效动作时，放大它忽略的视觉变化",
+      "url": "papers/2612.16143/",
+      "arxivUrl": "https://arxiv.org/abs/2612.16143",
+      "date": "2026-12-13",
+      "tags": [
+        "VLA 与策略学习"
+      ]
+    },
+    {
+      "id": "2612.16706",
+      "title": "ALTER：学完新技能，再让代码智能体修补旧技能遗忘",
+      "url": "papers/2612.16706/",
+      "arxivUrl": "https://arxiv.org/abs/2612.16706",
+      "date": "2026-12-13",
+      "tags": [
+        "VLA 与策略学习",
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2612.14488",
+      "title": "ViewLA：冻结机械臂策略，主动把相机调回它熟悉的视角",
+      "url": "papers/2612.14488/",
+      "arxivUrl": "https://arxiv.org/abs/2612.14488",
+      "date": "2026-12-13",
+      "tags": [
+        "VLA 与策略学习",
+        "主动感知"
+      ]
+    },
+    {
       "id": "2612.17172",
       "title": "PyRUA-Coder 1.0：把必要的判断留在机器人代码里",
       "url": "papers/2612.17172/",
