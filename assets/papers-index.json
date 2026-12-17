@@ -2,6 +2,104 @@
   "schemaVersion": 1,
   "papers": [
     {
+      "id": "2612.24235",
+      "title": "ARISE：让智能体在机械臂执行前检查轨迹",
+      "url": "papers/2612.24235/",
+      "arxivUrl": "https://arxiv.org/abs/2612.24235",
+      "date": "2026-12-17",
+      "tags": [
+        "VLA 与策略学习",
+        "世界模型与 WAM",
+        "智能体与程序学习",
+        "记忆与技能"
+      ]
+    },
+    {
+      "id": "2612.24820",
+      "title": "Smoke Before Fire：VLA 报警时，RUA 接管真能救回来吗？",
+      "url": "papers/2612.24820/",
+      "arxivUrl": "https://arxiv.org/abs/2612.24820",
+      "date": "2026-12-17",
+      "tags": [
+        "VLA 与策略学习"
+      ]
+    },
+    {
+      "id": "2612.24470",
+      "title": "Knowing Where to Go：一次巡览视频能否帮助移动机械臂找到正确房间？",
+      "url": "papers/2612.24470/",
+      "arxivUrl": "https://arxiv.org/abs/2612.24470",
+      "date": "2026-12-17",
+      "tags": [
+        "VLA 与策略学习",
+        "智能体与程序学习",
+        "移动操作"
+      ]
+    },
+    {
+      "id": "2612.24268",
+      "title": "WM-Horizon：世界动作模型什么时候该停下来再看一眼？",
+      "url": "papers/2612.24268/",
+      "arxivUrl": "https://arxiv.org/abs/2612.24268",
+      "date": "2026-12-17",
+      "tags": [
+        "世界模型与 WAM"
+      ]
+    },
+    {
+      "id": "2612.24933",
+      "title": "HWM-0：把第一人称人类视频用于世界与动作的联合学习",
+      "url": "papers/2612.24933/",
+      "arxivUrl": "https://arxiv.org/abs/2612.24933",
+      "date": "2026-12-17",
+      "tags": [
+        "VLA 与策略学习",
+        "世界模型与 WAM"
+      ]
+    },
+    {
+      "id": "2612.24939",
+      "title": "RehearseBot：让代码智能体先在重建场景中试做，再操作",
+      "url": "papers/2612.24939/",
+      "arxivUrl": "https://arxiv.org/abs/2612.24939",
+      "date": "2026-12-17",
+      "tags": [
+        "智能体与程序学习",
+        "记忆与技能"
+      ]
+    },
+    {
+      "id": "2612.25122",
+      "title": "RoboRSIBench：区分练熟原题与迁移已有技能",
+      "url": "papers/2612.25122/",
+      "arxivUrl": "https://arxiv.org/abs/2612.25122",
+      "date": "2026-12-17",
+      "tags": [
+        "智能体与程序学习",
+        "记忆与技能"
+      ]
+    },
+    {
+      "id": "2612.23648",
+      "title": "SCALPEL：修机器人代码时，不必每次重放整条任务",
+      "url": "papers/2612.23648/",
+      "arxivUrl": "https://arxiv.org/abs/2612.23648",
+      "date": "2026-12-17",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2612.24127",
+      "title": "Realtime-VLA TURBO：不重训策略，怎样让真机动作更快？",
+      "url": "papers/2612.24127/",
+      "arxivUrl": "https://arxiv.org/abs/2612.24127",
+      "date": "2026-12-17",
+      "tags": [
+        "VLA 与策略学习"
+      ]
+    },
+    {
       "id": "2612.20732",
       "title": "Nav2Manip：用一个策略走到目标、抓起物体并收臂",
       "url": "papers/2612.20732/",
@@ -6711,6 +6809,18 @@
       "date": "2026-12-07",
       "tags": [
         "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "source:8502dd7c388ee026f6c3162c",
+      "title": "1.π₁：把动作纳入预训练，长任务到底能做多久？",
+      "kind": "announcement",
+      "url": "daily/2026-12-17/#source-8502dd7c388ee026f6c3162c",
+      "arxivUrl": null,
+      "sourceUrl": "https://www.pi.website/download/pi1.pdf#page=1",
+      "date": "2026-12-17",
+      "tags": [
+        "官方技术报告"
       ]
     },
     {
