@@ -2,6 +2,83 @@
   "schemaVersion": 1,
   "papers": [
     {
+      "id": "2612.25417",
+      "title": "SkillGEM：从一次意外有效的拉扯中学会展平衣物",
+      "url": "papers/2612.25417/",
+      "arxivUrl": "https://arxiv.org/abs/2612.25417",
+      "date": "2026-12-18",
+      "tags": [
+        "智能体与程序学习",
+        "记忆与技能"
+      ]
+    },
+    {
+      "id": "2612.25287",
+      "title": "RUABench：机器人思考时，让环境继续运动",
+      "url": "papers/2612.25287/",
+      "arxivUrl": "https://arxiv.org/abs/2612.25287",
+      "date": "2026-12-18",
+      "tags": [
+        "VLA 与策略学习",
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2612.26902",
+      "title": "StreamRUA：流式生成的每一条命令，都在执行前重新核对",
+      "url": "papers/2612.26902/",
+      "arxivUrl": "https://arxiv.org/abs/2612.26902",
+      "date": "2026-12-18",
+      "tags": [
+        "VLA 与策略学习"
+      ]
+    },
+    {
+      "id": "2612.27226",
+      "title": "MOSAIC：先看演示，后给指令，机器人还能找对证据吗？",
+      "url": "papers/2612.27226/",
+      "arxivUrl": "https://arxiv.org/abs/2612.27226",
+      "date": "2026-12-18",
+      "tags": [
+        "世界模型与 WAM",
+        "智能体与程序学习",
+        "记忆与技能"
+      ]
+    },
+    {
+      "id": "2612.26742",
+      "title": "Can Astra Guide a VLA to Solve RoboMME?：什么时候让低层策略自己做",
+      "url": "papers/2612.26742/",
+      "arxivUrl": "https://arxiv.org/abs/2612.26742",
+      "date": "2026-12-18",
+      "tags": [
+        "VLA 与策略学习",
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2612.27229",
+      "title": "Cardea：世界模型应该多相信自己想象的未来？",
+      "url": "papers/2612.27229/",
+      "arxivUrl": "https://arxiv.org/abs/2612.27229",
+      "date": "2026-12-18",
+      "tags": [
+        "世界模型与 WAM"
+      ]
+    },
+    {
+      "id": "2612.26544",
+      "title": "MemFrontier：先回到记得的位置，找不到再探索",
+      "url": "papers/2612.26544/",
+      "arxivUrl": "https://arxiv.org/abs/2612.26544",
+      "date": "2026-12-18",
+      "tags": [
+        "智能体与程序学习",
+        "记忆与技能",
+        "VLN · 视觉语言导航"
+      ]
+    },
+    {
       "id": "2612.24235",
       "title": "ARISE：让智能体在机械臂执行前检查轨迹",
       "url": "papers/2612.24235/",
