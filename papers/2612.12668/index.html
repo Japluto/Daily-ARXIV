@@ -4305,7 +4305,29 @@
   <a href="#_3" class="md-nav__link">
     <span class="md-ellipsis">
       
-        实验与阅读建议
+        仿真闭环
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        开销和局限
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#when" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        对 WHEN 的启发
       
     </span>
   </a>
@@ -18529,6 +18551,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -18581,6 +18607,62 @@
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
             
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../weekly/2026-12-18/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2026-12-18
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../weekly/2026-12-11/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2026-12-11
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
               
             
               
@@ -19486,7 +19568,29 @@
   <a href="#_3" class="md-nav__link">
     <span class="md-ellipsis">
       
-        实验与阅读建议
+        仿真闭环
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        开销和局限
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#when" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        对 WHEN 的启发
       
     </span>
   </a>
@@ -19510,21 +19614,21 @@
 
 
 
-<p class="eyebrow">PAPER NOTE · 精选 09</p>
+<p class="eyebrow">PAPER NOTE · 精选 02</p>
 
 <h1 id="raem">RAEM：把后续成功的学习信号还给当初存下的关键帧<a class="headerlink" href="#raem" title="Permanent link">&para;</a></h1>
-<p class="paper-title-full">RAEM：把后续成功的学习信号还给当初存下的关键帧</p>
+<p class="paper-title-full">RAEM：用事后检索回报学习保留与释放</p>
 
 <div class="pill-row"><a class="pill" href="../../topics/vla/">VLA 与策略学习</a><a class="pill" href="../../topics/agents/">智能体与程序学习</a><a class="pill" href="../../topics/memory/">记忆与技能</a></div>
 
-<p class="paper-meta">首发 2026-12-08 · arXiv:2612.12668v1 &nbsp;·&nbsp; 收录于 <a href="../../daily/2026-12-10/">2026-12-10 日报</a></p>
+<p class="paper-meta">首发 2026-12-08，arXiv v1 &nbsp;·&nbsp; 收录于 <a href="../../weekly/2026-12-11/">2026-12-11 周报</a></p>
 
 <div data-reading-detail="2612.12668"></div>
 
-<div class="paper-actions"><a href="https://arxiv.org/abs/2612.12668" target="_blank" rel="noopener noreferrer">论文原文 ↗</a><a href="https://arxiv.org/pdf/2612.12668" target="_blank" rel="noopener noreferrer">PDF ↗</a><a href="https://arxiv.org/html/2612.12668v1" target="_blank" rel="noopener noreferrer">HTML ↗</a><a href="https://hjfy.top/arxiv/2612.12668" target="_blank" rel="noopener noreferrer">中文翻译 ↗</a><a href="../../daily/2026-12-10/">返回本期目录</a></div>
+<div class="paper-actions"><a href="https://arxiv.org/abs/2612.12668" target="_blank" rel="noopener noreferrer">论文原文 ↗</a><a href="https://arxiv.org/pdf/2612.12668" target="_blank" rel="noopener noreferrer">PDF ↗</a><a href="https://arxiv.org/html/2612.12668v1" target="_blank" rel="noopener noreferrer">HTML ↗</a><a href="https://hjfy.top/arxiv/2612.12668" target="_blank" rel="noopener noreferrer">中文翻译 ↗</a><a href="../../weekly/2026-12-11/">返回本期目录</a></div>
 <p class="resource-note">在核验的原文和摘要中未找到可确认的作者项目或代码入口。 <span>（2026-12-10 核查）</span></p>
 
-<p class="paper-classification">核心方法｜Agent、VLA｜高层记忆与子任务决策｜仿真操作</p>
+<p class="paper-classification">检索与上下文刷新</p>
 
 <section aria-labelledby="paper-abstract" class="paper-abstract" data-paper-abstract="data-paper-abstract">
 <h2 id="paper-abstract">Abstract · 摘要原文<a class="headerlink" href="#paper-abstract" title="Permanent link">&para;</a></h2>
@@ -19542,10 +19646,14 @@
 </figure>
 
 <h2 id="_2">方法<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
-<p>高层模型决定保存、检索或丢弃哪些画面，再以语言调用冻结的低层 VLA；若后续成功阶段确实检索了旧帧，训练时奖励当初的写入决策。</p>
-<h2 id="_3">实验与阅读建议<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h2>
-<p>RoboMemArena 上每个种子 26 项×10 回合、共 4 个种子：整任务成功率 50.0% 对 PrediMem 的 38.5%，累计完成指标 63.1% 对 55.2%。保持其他设置、移除回溯奖励后，整任务成功率降至 37.0%。这是经过监督微调和强化学习的高层记忆改进，不是无需训练的提示词技巧，也没有证明底层抓取更准。</p>
-<p class="source-note">整理自《具身智能论文精选｜2026-12-10》，保留原文的文字与数据。<a href="../../about/">关于阅读笔记</a></p>
+<p>关键帧保留为主要证据，语义和视觉表征构建索引并合并记录；在有限容量下，将写入和释放作为强化学习动作。某帧后来被检索且相关片段成功时，对早先写入进行事后归因，同时设置存储成本。奖励是检索与成功的代理信号，不是已识别该帧的因果贡献。</p>
+<h2 id="_3">仿真闭环<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h2>
+<p>RoboMemArena 上完整方法 TSR/CSR 50.0±3.0%/63.1±1.7%，论文报告的 PrediMem 对照 38.5%/55.2%。相比仅片段奖励的 RAEM+RL，加入持久性压力与跨片段回溯奖励后 TSR/CSR 由 42.7%/59.1% 升至 50.0%/63.1%；这是两项联合贡献。固定其他设置去掉回溯奖励，TSR/CSR 为 37.0%/55.8%，完整为 50.0%/63.1%。这些属于模拟基准，不是真机结果。</p>
+<h2 id="_4">开销和局限<a class="headerlink" href="#_4" title="Permanent link">&para;</a></h2>
+<p>RoboMemArena 统计中，完整方法平均保留 25.61 帧、每次高层调用检索 8.78 帧，推理延迟 2.50 秒；容量上限 50 帧、每次最多 10 帧。此数为系统推理延迟，不等同纯检索时间。回溯奖励可能奖励被相关但非必要的帧；方法管理视觉事件记忆而非连续接触动作示范，未报告接触阶段触发和真机验证；原文未找到作者代码链接。</p>
+<h2 id="when">对 WHEN 的启发<a class="headerlink" href="#when" title="Permanent link">&para;</a></h2>
+<p>可用未来动作预测或配对 rollout 的实际收益建立上下文持久性标签，同时对持有和刷新设置成本。论文结果支持其设置中的价值导向记忆管理，不证明对 Stage-Structured Retrieval 有效。</p>
+<p class="source-note">整理自《机器人模仿学习检索与上下文刷新周报｜2026-12-11》，保留原文的文字与数据。<a href="../../about/">关于阅读笔记</a></p>
 
 
 

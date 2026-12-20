@@ -250,6 +250,26 @@
       ]
     },
     {
+      "id": "2612.24579",
+      "title": "PHASE：历史条件下的感知与示范模仿",
+      "url": "papers/2612.24579/",
+      "arxivUrl": "https://arxiv.org/abs/2612.24579",
+      "date": "2026-12-18",
+      "tags": [
+        "记忆与技能"
+      ]
+    },
+    {
+      "id": "2612.23979",
+      "title": "UViP：用专家动作估计窗口级感官效用",
+      "url": "papers/2612.23979/",
+      "arxivUrl": "https://arxiv.org/abs/2612.23979",
+      "date": "2026-12-18",
+      "tags": [
+        "记忆与技能"
+      ]
+    },
+    {
       "id": "2612.24235",
       "title": "ARISE：让智能体在机械臂执行前检查轨迹",
       "url": "papers/2612.24235/",
@@ -890,6 +910,30 @@
       ]
     },
     {
+      "id": "2612.06747",
+      "title": "DrillMem：预算内按需加深检索",
+      "url": "papers/2612.06747/",
+      "arxivUrl": "https://arxiv.org/abs/2612.06747",
+      "date": "2026-12-11",
+      "tags": [
+        "VLA 与策略学习",
+        "智能体与程序学习",
+        "记忆与技能"
+      ]
+    },
+    {
+      "id": "2612.12668",
+      "title": "RAEM：用事后检索回报学习保留与释放",
+      "url": "papers/2612.12668/",
+      "arxivUrl": "https://arxiv.org/abs/2612.12668",
+      "date": "2026-12-11",
+      "tags": [
+        "VLA 与策略学习",
+        "智能体与程序学习",
+        "记忆与技能"
+      ]
+    },
+    {
       "id": "2612.12448",
       "title": "Kinex：让机器人智能体积累可执行技能",
       "url": "papers/2612.12448/",
@@ -974,18 +1018,6 @@
       "tags": [
         "VLA 与策略学习",
         "智能体与程序学习"
-      ]
-    },
-    {
-      "id": "2612.12668",
-      "title": "RAEM：把后续成功的学习信号还给当初存下的关键帧",
-      "url": "papers/2612.12668/",
-      "arxivUrl": "https://arxiv.org/abs/2612.12668",
-      "date": "2026-12-10",
-      "tags": [
-        "VLA 与策略学习",
-        "智能体与程序学习",
-        "记忆与技能"
       ]
     },
     {
@@ -1093,18 +1125,6 @@
         "VLA 与策略学习",
         "智能体与程序学习",
         "VLN · 视觉语言导航"
-      ]
-    },
-    {
-      "id": "2612.06747",
-      "title": "DrillMem: Progressive Retrieval over Hierarchical Memory for Long-Horizon Robotic Manipulation",
-      "url": "papers/2612.06747/",
-      "arxivUrl": "https://arxiv.org/abs/2612.06747",
-      "date": "2026-12-08",
-      "tags": [
-        "VLA 与策略学习",
-        "智能体与程序学习",
-        "记忆与技能"
       ]
     },
     {
