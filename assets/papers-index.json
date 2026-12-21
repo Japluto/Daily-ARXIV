@@ -2,6 +2,49 @@
   "schemaVersion": 1,
   "papers": [
     {
+      "id": "2612.27860",
+      "title": "Lessons, Not Gradients：冻结模型，把失败经验写成可复用的行动条件",
+      "url": "papers/2612.27860/",
+      "arxivUrl": "https://arxiv.org/abs/2612.27860",
+      "date": "2026-12-21",
+      "tags": [
+        "智能体与程序学习",
+        "记忆与技能"
+      ]
+    },
+    {
+      "id": "2612.26417",
+      "title": "XR-Harness：把设备接口发现与执行中的结果验证分开测",
+      "url": "papers/2612.26417/",
+      "arxivUrl": "https://arxiv.org/abs/2612.26417",
+      "date": "2026-12-21",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2612.27334",
+      "title": "ToyBlocks：用可替换的规划器和控制器定位机械臂失败原因",
+      "url": "papers/2612.27334/",
+      "arxivUrl": "https://arxiv.org/abs/2612.27334",
+      "date": "2026-12-21",
+      "tags": [
+        "VLA 与策略学习",
+        "世界模型与 WAM",
+        "记忆与技能"
+      ]
+    },
+    {
+      "id": "2612.29342",
+      "title": "SwiftWAM：滚动预测多个时间尺度，同时保持双臂闭环控制",
+      "url": "papers/2612.29342/",
+      "arxivUrl": "https://arxiv.org/abs/2612.29342",
+      "date": "2026-12-21",
+      "tags": [
+        "世界模型与 WAM"
+      ]
+    },
+    {
       "id": "2612.22178",
       "title": "Emerge-Harness：让机器人智能体调用专门训练的 VLA 技能",
       "url": "papers/2612.22178/",
