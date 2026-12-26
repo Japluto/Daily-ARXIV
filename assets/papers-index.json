@@ -2,6 +2,101 @@
   "schemaVersion": 1,
   "papers": [
     {
+      "id": "2612.40549",
+      "title": "LoopRUA：两台移动机械臂如何给坐姿人体模型穿 T 恤",
+      "url": "papers/2612.40549/",
+      "arxivUrl": "https://arxiv.org/abs/2612.40549",
+      "date": "2026-12-26",
+      "tags": [
+        "智能体与程序学习",
+        "移动操作"
+      ]
+    },
+    {
+      "id": "2612.40532",
+      "title": "WEDex：双手灵巧操作，偶尔做成与稳定做成差多少？",
+      "url": "papers/2612.40532/",
+      "arxivUrl": "https://arxiv.org/abs/2612.40532",
+      "date": "2026-12-26",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2612.40783",
+      "title": "Obs2Act：把跨回合经验写成可执行的感知工具",
+      "url": "papers/2612.40783/",
+      "arxivUrl": "https://arxiv.org/abs/2612.40783",
+      "date": "2026-12-26",
+      "tags": [
+        "智能体与程序学习",
+        "记忆与技能"
+      ]
+    },
+    {
+      "id": "2612.40976",
+      "title": "η₀（ETA0）：把闭环使用机器人接口的能力训进模型",
+      "url": "papers/2612.40976/",
+      "arxivUrl": "https://arxiv.org/abs/2612.40976",
+      "date": "2026-12-26",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2612.41434",
+      "title": "ProDigi：先写好工具，再用代码控制 57 个关节",
+      "url": "papers/2612.41434/",
+      "arxivUrl": "https://arxiv.org/abs/2612.41434",
+      "date": "2026-12-26",
+      "tags": [
+        "智能体与程序学习"
+      ]
+    },
+    {
+      "id": "2612.41181",
+      "title": "When Should Robot-Use Agents Forget?：何时该忘掉“已经抓住”的记录",
+      "url": "papers/2612.41181/",
+      "arxivUrl": "https://arxiv.org/abs/2612.41181",
+      "date": "2026-12-26",
+      "tags": [
+        "智能体与程序学习",
+        "记忆与技能"
+      ]
+    },
+    {
+      "id": "2612.39884",
+      "title": "SwiftRTC：不重训世界动作模型，缩短两段动作之间的等待",
+      "url": "papers/2612.39884/",
+      "arxivUrl": "https://arxiv.org/abs/2612.39884",
+      "date": "2026-12-26",
+      "tags": [
+        "世界模型与 WAM"
+      ]
+    },
+    {
+      "id": "2612.40741",
+      "title": "R³M-WAM：让记忆帮助策略判断继续还是停止",
+      "url": "papers/2612.40741/",
+      "arxivUrl": "https://arxiv.org/abs/2612.40741",
+      "date": "2026-12-26",
+      "tags": [
+        "VLA 与策略学习",
+        "世界模型与 WAM",
+        "记忆与技能"
+      ]
+    },
+    {
+      "id": "2612.40013",
+      "title": "Virtual Hand：把真实抓偏的零件，变回策略熟悉的握姿",
+      "url": "papers/2612.40013/",
+      "arxivUrl": "https://arxiv.org/abs/2612.40013",
+      "date": "2026-12-26",
+      "tags": [
+        "VLA 与策略学习"
+      ]
+    },
+    {
       "id": "2612.38306",
       "title": "WorldRUA：先在场景模型里预演，再让双臂执行",
       "url": "papers/2612.38306/",
